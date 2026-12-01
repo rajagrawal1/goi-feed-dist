@@ -1,9 +1,9 @@
 {
   "schemaVersion": 4,
   "tagsRulesVersion": 6,
-  "generatedAt": "2026-12-01T06:24:33.751117+00:00",
-  "version": 1796106273,
-  "expires": "2026-12-08T06:24:33Z",
+  "generatedAt": "2026-12-01T21:08:17.892870+00:00",
+  "version": 1796159297,
+  "expires": "2026-12-08T21:08:17Z",
   "keyId": "433255ec77dedacb",
   "source": "Income Tax Department (incometax.gov.in), GST Network (gst.gov.in), Reserve Bank of India (rbi.org.in), RBI notifications (rbi.org.in), SEBI (sebi.gov.in), NSE (nseindia.com), PIB (pib.gov.in), BSE (bseindia.com)",
   "sources": [
@@ -11,52 +11,94 @@
       "name": "Income Tax Department",
       "url": "https://www.incometax.gov.in/iec/foportal/rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-01T06:24:33.751117+00:00"
+      "lastOkAt": "2026-12-01T21:08:17.892870+00:00"
     },
     {
       "name": "GST Network",
       "url": "https://www.gst.gov.in/fomessage/newsupdates",
       "ok": true,
-      "lastOkAt": "2026-12-01T06:24:33.751117+00:00"
+      "lastOkAt": "2026-12-01T21:08:17.892870+00:00"
     },
     {
       "name": "Reserve Bank of India",
       "url": "https://www.rbi.org.in/pressreleases_rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-01T06:24:33.751117+00:00"
+      "lastOkAt": "2026-12-01T21:08:17.892870+00:00"
     },
     {
       "name": "RBI notifications",
       "url": "https://www.rbi.org.in/notifications_rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-01T06:24:33.751117+00:00"
+      "lastOkAt": "2026-12-01T21:08:17.892870+00:00"
     },
     {
       "name": "SEBI",
       "url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&ssid=7&smid=0",
       "ok": true,
-      "lastOkAt": "2026-12-01T06:24:33.751117+00:00"
+      "lastOkAt": "2026-12-01T21:08:17.892870+00:00"
     },
     {
       "name": "NSE",
       "url": "https://nsearchives.nseindia.com/content/RSS/Circulars.xml",
       "ok": true,
-      "lastOkAt": "2026-12-01T06:24:33.751117+00:00"
+      "lastOkAt": "2026-12-01T21:08:17.892870+00:00"
     },
     {
       "name": "PIB",
       "url": "https://www.pib.gov.in/allRel.aspx?reg=3&lang=1",
       "ok": true,
-      "lastOkAt": "2026-12-01T06:24:33.751117+00:00"
+      "lastOkAt": "2026-12-01T21:08:17.892870+00:00"
     },
     {
       "name": "BSE",
       "url": "https://www.bseindia.com/data/xml/notices.xml",
       "ok": true,
-      "lastOkAt": "2026-12-01T06:24:33.751117+00:00"
+      "lastOkAt": "2026-12-01T21:08:17.892870+00:00"
     }
   ],
   "announcements": [
+    {
+      "id": "sebi-99682",
+      "title": "Technology Governance framework of Subsidiaries of Market Infrastructure Institutions (MIIs)",
+      "sourceUrl": "https://www.sebi.gov.in/legal/circulars/dec-2026/technology-governance-framework-of-subsidiaries-of-market-infrastructure-institutions-miis-_99682.html",
+      "category": "MARKETS",
+      "summary": "Technology Governance framework of Subsidiaries of Market Infrastructure Institutions (MIIs)",
+      "ministry": "Securities and Exchange Board of India",
+      "publishedAt": "2026-11-30T18:30:00+00:00",
+      "tags": []
+    },
+    {
+      "id": "gst-694",
+      "title": "Advisory on amendment of Principal Place of Business for Taxpayers registered under Rule 14A, 2026",
+      "sourceUrl": "https://www.gst.gov.in/newsandupdates",
+      "category": "GST",
+      "summary": "In accordance with Rule 19 of the CGST Rules, 2017, the GST Portal has introduced changes to the process for amendment of the Principal Place of Business (PPoB) for taxpayers registered under Rule 14A and who have not opted out of the said provision. How to apply for amendment of Principal Place of Business?",
+      "ministry": "GST Network (gst.gov.in)",
+      "publishedAt": "2026-11-30T18:30:00+00:00",
+      "tags": []
+    },
+    {
+      "id": "gst-693",
+      "title": "Advisory on Application for Cancellation of Registration, 2026",
+      "sourceUrl": "https://www.gst.gov.in/newsandupdates",
+      "category": "GST",
+      "summary": "",
+      "ministry": "GST Network (gst.gov.in)",
+      "publishedAt": "2026-11-30T18:30:00+00:00",
+      "tags": [
+        "SMALL_BUSINESS"
+      ]
+    },
+    {
+      "id": "gst-692",
+      "title": "Gross and Net GST revenue collections for the month of November, 2026",
+      "sourceUrl": "https://www.gst.gov.in/newsandupdates",
+      "category": "GST",
+      "summary": "Please click on the link below to view the gross and net GST revenue collections for the month of November, 2026. https://tutorial.gst.gov.in/downloads/news/final_monthly_gst_data_for_nov_2026_for_publishing.pdf Thanks, Team GSTN",
+      "ministry": "GST Network (gst.gov.in)",
+      "publishedAt": "2026-11-30T18:30:00+00:00",
+      "tags": []
+    },
     {
       "id": "rbi-64084",
       "title": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2021-22 Series II due on December 01, 2026",
