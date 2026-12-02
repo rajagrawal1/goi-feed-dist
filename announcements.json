@@ -1,9 +1,9 @@
 {
   "schemaVersion": 4,
   "tagsRulesVersion": 6,
-  "generatedAt": "2026-12-01T21:08:17.892870+00:00",
-  "version": 1796159297,
-  "expires": "2026-12-08T21:08:17Z",
+  "generatedAt": "2026-12-02T14:30:27.766742+00:00",
+  "version": 1796221827,
+  "expires": "2026-12-09T14:30:27Z",
   "keyId": "433255ec77dedacb",
   "source": "Income Tax Department (incometax.gov.in), GST Network (gst.gov.in), Reserve Bank of India (rbi.org.in), RBI notifications (rbi.org.in), SEBI (sebi.gov.in), NSE (nseindia.com), PIB (pib.gov.in), BSE (bseindia.com)",
   "sources": [
@@ -11,52 +11,76 @@
       "name": "Income Tax Department",
       "url": "https://www.incometax.gov.in/iec/foportal/rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-01T21:08:17.892870+00:00"
+      "lastOkAt": "2026-12-02T14:30:27.766742+00:00"
     },
     {
       "name": "GST Network",
       "url": "https://www.gst.gov.in/fomessage/newsupdates",
       "ok": true,
-      "lastOkAt": "2026-12-01T21:08:17.892870+00:00"
+      "lastOkAt": "2026-12-02T14:30:27.766742+00:00"
     },
     {
       "name": "Reserve Bank of India",
       "url": "https://www.rbi.org.in/pressreleases_rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-01T21:08:17.892870+00:00"
+      "lastOkAt": "2026-12-02T14:30:27.766742+00:00"
     },
     {
       "name": "RBI notifications",
       "url": "https://www.rbi.org.in/notifications_rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-01T21:08:17.892870+00:00"
+      "lastOkAt": "2026-12-02T14:30:27.766742+00:00"
     },
     {
       "name": "SEBI",
       "url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&ssid=7&smid=0",
       "ok": true,
-      "lastOkAt": "2026-12-01T21:08:17.892870+00:00"
+      "lastOkAt": "2026-12-02T14:30:27.766742+00:00"
     },
     {
       "name": "NSE",
       "url": "https://nsearchives.nseindia.com/content/RSS/Circulars.xml",
       "ok": true,
-      "lastOkAt": "2026-12-01T21:08:17.892870+00:00"
+      "lastOkAt": "2026-12-02T14:30:27.766742+00:00"
     },
     {
       "name": "PIB",
       "url": "https://www.pib.gov.in/allRel.aspx?reg=3&lang=1",
       "ok": true,
-      "lastOkAt": "2026-12-01T21:08:17.892870+00:00"
+      "lastOkAt": "2026-12-02T14:30:27.766742+00:00"
     },
     {
       "name": "BSE",
       "url": "https://www.bseindia.com/data/xml/notices.xml",
       "ok": true,
-      "lastOkAt": "2026-12-01T21:08:17.892870+00:00"
+      "lastOkAt": "2026-12-02T14:30:27.766742+00:00"
     }
   ],
   "announcements": [
+    {
+      "id": "bse-20261202-16",
+      "title": "Scrips not available for trading in T+0 rolling settlement cycle on December 31,2026",
+      "sourceUrl": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261202-16/20261202-16.pdf",
+      "category": "MARKETS",
+      "summary": "",
+      "ministry": "BSE Limited",
+      "publishedAt": "2026-12-02T12:48:41+00:00",
+      "tags": [
+        "INVESTOR"
+      ]
+    },
+    {
+      "id": "bse-20261202-15",
+      "title": "Scrips not available for trading in T+0 rolling settlement cycle on December 21,2026",
+      "sourceUrl": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261202-15/20261202-15.pdf",
+      "category": "MARKETS",
+      "summary": "",
+      "ministry": "BSE Limited",
+      "publishedAt": "2026-12-02T12:48:35+00:00",
+      "tags": [
+        "INVESTOR"
+      ]
+    },
     {
       "id": "sebi-99682",
       "title": "Technology Governance framework of Subsidiaries of Market Infrastructure Institutions (MIIs)",
