@@ -1,9 +1,9 @@
 {
   "schemaVersion": 4,
   "tagsRulesVersion": 6,
-  "generatedAt": "2026-12-03T02:21:37.408368+00:00",
-  "version": 1796264497,
-  "expires": "2026-12-10T02:21:37Z",
+  "generatedAt": "2026-12-03T18:38:13.251973+00:00",
+  "version": 1796323093,
+  "expires": "2026-12-10T18:38:13Z",
   "keyId": "433255ec77dedacb",
   "source": "Income Tax Department (incometax.gov.in), GST Network (gst.gov.in), Reserve Bank of India (rbi.org.in), RBI notifications (rbi.org.in), SEBI (sebi.gov.in), NSE (nseindia.com), PIB (pib.gov.in), BSE (bseindia.com)",
   "sources": [
@@ -11,52 +11,138 @@
       "name": "Income Tax Department",
       "url": "https://www.incometax.gov.in/iec/foportal/rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-03T02:21:37.408368+00:00"
+      "lastOkAt": "2026-12-03T18:38:13.251973+00:00"
     },
     {
       "name": "GST Network",
       "url": "https://www.gst.gov.in/fomessage/newsupdates",
       "ok": true,
-      "lastOkAt": "2026-12-03T02:21:37.408368+00:00"
+      "lastOkAt": "2026-12-03T18:38:13.251973+00:00"
     },
     {
       "name": "Reserve Bank of India",
       "url": "https://www.rbi.org.in/pressreleases_rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-03T02:21:37.408368+00:00"
+      "lastOkAt": "2026-12-03T18:38:13.251973+00:00"
     },
     {
       "name": "RBI notifications",
       "url": "https://www.rbi.org.in/notifications_rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-03T02:21:37.408368+00:00"
+      "lastOkAt": "2026-12-03T18:38:13.251973+00:00"
     },
     {
       "name": "SEBI",
       "url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&ssid=7&smid=0",
       "ok": true,
-      "lastOkAt": "2026-12-03T02:21:37.408368+00:00"
+      "lastOkAt": "2026-12-03T18:38:13.251973+00:00"
     },
     {
       "name": "NSE",
       "url": "https://nsearchives.nseindia.com/content/RSS/Circulars.xml",
       "ok": true,
-      "lastOkAt": "2026-12-03T02:21:37.408368+00:00"
+      "lastOkAt": "2026-12-03T18:38:13.251973+00:00"
     },
     {
       "name": "PIB",
       "url": "https://www.pib.gov.in/allRel.aspx?reg=3&lang=1",
       "ok": true,
-      "lastOkAt": "2026-12-03T02:21:37.408368+00:00"
+      "lastOkAt": "2026-12-03T18:38:13.251973+00:00"
     },
     {
       "name": "BSE",
       "url": "https://www.bseindia.com/data/xml/notices.xml",
       "ok": true,
-      "lastOkAt": "2026-12-03T02:21:37.408368+00:00"
+      "lastOkAt": "2026-12-03T18:38:13.251973+00:00"
     }
   ],
   "announcements": [
+    {
+      "id": "bse-20261203-36",
+      "title": "Mock Trading on Saturday, December 05, for Commodity Derivatives segment",
+      "sourceUrl": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261203-36/20261203-36.pdf",
+      "category": "MARKETS",
+      "summary": "",
+      "ministry": "BSE Limited",
+      "publishedAt": "2026-12-03T14:18:17+00:00",
+      "tags": [
+        "FNO_TRADER"
+      ]
+    },
+    {
+      "id": "bse-20261203-35",
+      "title": "Mock Trading on Saturday, December 05, 2026, for Upgraded Currency Derivatives segment",
+      "sourceUrl": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261203-35/20261203-35.pdf",
+      "category": "MARKETS",
+      "summary": "",
+      "ministry": "BSE Limited",
+      "publishedAt": "2026-12-03T14:18:13+00:00",
+      "tags": [
+        "FNO_TRADER"
+      ]
+    },
+    {
+      "id": "rbin-13774",
+      "title": "Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13774&Mode=0",
+      "category": "RATES",
+      "summary": "Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026",
+      "ministry": "Reserve Bank of India",
+      "publishedAt": "2026-12-03T13:05:00+00:00",
+      "tags": []
+    },
+    {
+      "id": "rbin-13773",
+      "title": "Risk Management and Inter-Bank Dealings - Foreign Exchange Risk Reserve (FERR) – Amendment",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13773&Mode=0",
+      "category": "RATES",
+      "summary": "Risk Management and Inter-Bank Dealings - Foreign Exchange Risk Reserve (FERR) – Amendment",
+      "ministry": "Reserve Bank of India",
+      "publishedAt": "2026-12-03T13:05:00+00:00",
+      "tags": []
+    },
+    {
+      "id": "bse-20261203-16",
+      "title": "Simplification of client on-boarding and rationalisation of risk management framework at KYC Registration Agencies",
+      "sourceUrl": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261203-16/20261203-16.pdf",
+      "category": "MARKETS",
+      "summary": "",
+      "ministry": "BSE Limited",
+      "publishedAt": "2026-12-03T12:25:15+00:00",
+      "tags": [
+        "INVESTOR"
+      ]
+    },
+    {
+      "id": "sebi-84390",
+      "title": "Review of Framework related to exit offer in case of change in sponsor for REITs",
+      "sourceUrl": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-framework-related-to-exit-offer-in-case-of-change-in-sponsor-for-reits-_84390.html",
+      "category": "MARKETS",
+      "summary": "Review of Framework related to exit offer in case of change in sponsor for REITs",
+      "ministry": "Securities and Exchange Board of India",
+      "publishedAt": "2026-12-02T18:30:00+00:00",
+      "tags": []
+    },
+    {
+      "id": "sebi-84285",
+      "title": "Review of threshold for unitholder approval for conversion of Private Listed InvIT into Public InvIT and Review of Framework related to exit offer in case of change in sponsor for InvITs",
+      "sourceUrl": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-threshold-for-unitholder-approval-for-conversion-of-private-listed-invit-into-public-invit-and-review-of-framework-related-to-exit-offer-in-case-of-change-in-sponsor-for-invits_84285.html",
+      "category": "MARKETS",
+      "summary": "Review of threshold for unitholder approval for conversion of Private Listed InvIT into Public InvIT and Review of Framework related to exit offer in case of change in sponsor for InvITs",
+      "ministry": "Securities and Exchange Board of India",
+      "publishedAt": "2026-12-02T18:30:00+00:00",
+      "tags": []
+    },
+    {
+      "id": "sebi-83903",
+      "title": "Additional measures to strengthen Business Continuity Plan (BCP) and Disaster Recovery (DR) of Market Infrastructure Institutions (MIIs)",
+      "sourceUrl": "https://www.sebi.gov.in/legal/circulars/dec-2026/additional-measures-to-strengthen-business-continuity-plan-bcp-and-disaster-recovery-dr-of-market-infrastructure-institutions-miis-_83903.html",
+      "category": "MARKETS",
+      "summary": "Additional measures to strengthen Business Continuity Plan (BCP) and Disaster Recovery (DR) of Market Infrastructure Institutions (MIIs)",
+      "ministry": "Securities and Exchange Board of India",
+      "publishedAt": "2026-12-02T18:30:00+00:00",
+      "tags": []
+    },
     {
       "id": "bse-20261202-16",
       "title": "Scrips not available for trading in T+0 rolling settlement cycle on December 31,2026",
