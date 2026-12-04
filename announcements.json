@@ -1,62 +1,166 @@
 {
   "schemaVersion": 4,
   "tagsRulesVersion": 6,
-  "generatedAt": "2026-12-04T04:19:43.506374+00:00",
-  "version": 1796357983,
-  "expires": "2026-12-11T04:19:43Z",
+  "generatedAt": "2026-12-04T20:51:43.061934+00:00",
+  "version": 1796417503,
+  "expires": "2026-12-11T20:51:43Z",
   "keyId": "433255ec77dedacb",
   "source": "Income Tax Department (incometax.gov.in), GST Network (gst.gov.in), Reserve Bank of India (rbi.org.in), RBI notifications (rbi.org.in), SEBI (sebi.gov.in), NSE (nseindia.com), PIB (pib.gov.in), BSE (bseindia.com)",
   "sources": [
     {
       "name": "Income Tax Department",
       "url": "https://www.incometax.gov.in/iec/foportal/rss.xml",
-      "ok": false,
-      "lastOkAt": "2026-12-03T18:38:13.251973+00:00"
+      "ok": true,
+      "lastOkAt": "2026-12-04T20:51:43.061934+00:00"
     },
     {
       "name": "GST Network",
       "url": "https://www.gst.gov.in/fomessage/newsupdates",
       "ok": true,
-      "lastOkAt": "2026-12-04T04:19:43.506374+00:00"
+      "lastOkAt": "2026-12-04T20:51:43.061934+00:00"
     },
     {
       "name": "Reserve Bank of India",
       "url": "https://www.rbi.org.in/pressreleases_rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-04T04:19:43.506374+00:00"
+      "lastOkAt": "2026-12-04T20:51:43.061934+00:00"
     },
     {
       "name": "RBI notifications",
       "url": "https://www.rbi.org.in/notifications_rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-04T04:19:43.506374+00:00"
+      "lastOkAt": "2026-12-04T20:51:43.061934+00:00"
     },
     {
       "name": "SEBI",
       "url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&ssid=7&smid=0",
       "ok": true,
-      "lastOkAt": "2026-12-04T04:19:43.506374+00:00"
+      "lastOkAt": "2026-12-04T20:51:43.061934+00:00"
     },
     {
       "name": "NSE",
       "url": "https://nsearchives.nseindia.com/content/RSS/Circulars.xml",
       "ok": true,
-      "lastOkAt": "2026-12-04T04:19:43.506374+00:00"
+      "lastOkAt": "2026-12-04T20:51:43.061934+00:00"
     },
     {
       "name": "PIB",
       "url": "https://www.pib.gov.in/allRel.aspx?reg=3&lang=1",
       "ok": true,
-      "lastOkAt": "2026-12-04T04:19:43.506374+00:00"
+      "lastOkAt": "2026-12-04T20:51:43.061934+00:00"
     },
     {
       "name": "BSE",
       "url": "https://www.bseindia.com/data/xml/notices.xml",
       "ok": true,
-      "lastOkAt": "2026-12-04T04:19:43.506374+00:00"
+      "lastOkAt": "2026-12-04T20:51:43.061934+00:00"
     }
   ],
   "announcements": [
+    {
+      "id": "bse-20261204-36",
+      "title": "Changes in Future Equivalent (FutEq)/(Delta) Intraday Position Limits Monitoring for Equity Index Derivatives on account of Closing Auction Session (CAS)",
+      "sourceUrl": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261204-36/20261204-36.pdf",
+      "category": "MARKETS",
+      "summary": "",
+      "ministry": "BSE Limited",
+      "publishedAt": "2026-12-04T14:11:32+00:00",
+      "tags": [
+        "INVESTOR",
+        "FNO_TRADER"
+      ]
+    },
+    {
+      "id": "rbi-64127",
+      "title": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2021-22 Series VIII due on December 07, 2026",
+      "sourceUrl": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64127",
+      "category": "RATES",
+      "summary": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2021-22 Series VIII due on December 07, 2026",
+      "ministry": "Reserve Bank of India",
+      "publishedAt": "2026-12-04T12:20:00+00:00",
+      "tags": [
+        "INVESTOR",
+        "SAVER"
+      ]
+    },
+    {
+      "id": "rbin-13779",
+      "title": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13779&Mode=0",
+      "category": "RATES",
+      "summary": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
+      "ministry": "Reserve Bank of India",
+      "publishedAt": "2026-12-04T12:10:00+00:00",
+      "tags": [
+        "NRI"
+      ]
+    },
+    {
+      "id": "rbin-13778",
+      "title": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13778&Mode=0",
+      "category": "RATES",
+      "summary": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
+      "ministry": "Reserve Bank of India",
+      "publishedAt": "2026-12-04T12:10:00+00:00",
+      "tags": [
+        "NRI"
+      ]
+    },
+    {
+      "id": "bse-20261204-12",
+      "title": "Revision in Non-Settlement Payment Process from Custodians to Members under T+1 Settlement",
+      "sourceUrl": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261204-12/20261204-12.pdf",
+      "category": "MARKETS",
+      "summary": "",
+      "ministry": "BSE Limited",
+      "publishedAt": "2026-12-04T11:21:45+00:00",
+      "tags": [
+        "INVESTOR"
+      ]
+    },
+    {
+      "id": "bse-20261204-10",
+      "title": "Mock Trading on Saturday, December 05, 2026, for Equity Derivatives segment",
+      "sourceUrl": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261204-10/20261204-10.pdf",
+      "category": "MARKETS",
+      "summary": "",
+      "ministry": "BSE Limited",
+      "publishedAt": "2026-12-04T10:53:16+00:00",
+      "tags": [
+        "FNO_TRADER"
+      ]
+    },
+    {
+      "id": "rbin-13777",
+      "title": "Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13777&Mode=0",
+      "category": "RATES",
+      "summary": "Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate",
+      "ministry": "Reserve Bank of India",
+      "publishedAt": "2026-12-04T10:25:00+00:00",
+      "tags": []
+    },
+    {
+      "id": "rbin-13776",
+      "title": "Standing Liquidity Facility for Primary Dealers",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13776&Mode=0",
+      "category": "RATES",
+      "summary": "Standing Liquidity Facility for Primary Dealers",
+      "ministry": "Reserve Bank of India",
+      "publishedAt": "2026-12-04T05:50:00+00:00",
+      "tags": []
+    },
+    {
+      "id": "rbin-13775",
+      "title": "Liquidity Adjustment Facility- Change in rates",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13775&Mode=0",
+      "category": "RATES",
+      "summary": "Liquidity Adjustment Facility- Change in rates",
+      "ministry": "Reserve Bank of India",
+      "publishedAt": "2026-12-04T05:35:00+00:00",
+      "tags": []
+    },
     {
       "id": "bse-20261203-36",
       "title": "Mock Trading on Saturday, December 05, for Commodity Derivatives segment",
