@@ -1,9 +1,9 @@
 {
   "schemaVersion": 4,
   "tagsRulesVersion": 6,
-  "generatedAt": "2026-12-05T11:59:23.373129+00:00",
-  "version": 1796471963,
-  "expires": "2026-12-12T11:59:23Z",
+  "generatedAt": "2026-12-05T21:18:00.071417+00:00",
+  "version": 1796505480,
+  "expires": "2026-12-12T21:18:00Z",
   "keyId": "433255ec77dedacb",
   "source": "Income Tax Department (incometax.gov.in), GST Network (gst.gov.in), Reserve Bank of India (rbi.org.in), RBI notifications (rbi.org.in), SEBI (sebi.gov.in), NSE (nseindia.com), PIB (pib.gov.in), BSE (bseindia.com)",
   "sources": [
@@ -11,49 +11,49 @@
       "name": "Income Tax Department",
       "url": "https://www.incometax.gov.in/iec/foportal/rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-05T11:59:23.373129+00:00"
+      "lastOkAt": "2026-12-05T21:18:00.071417+00:00"
     },
     {
       "name": "GST Network",
       "url": "https://www.gst.gov.in/fomessage/newsupdates",
       "ok": true,
-      "lastOkAt": "2026-12-05T11:59:23.373129+00:00"
+      "lastOkAt": "2026-12-05T21:18:00.071417+00:00"
     },
     {
       "name": "Reserve Bank of India",
       "url": "https://www.rbi.org.in/pressreleases_rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-05T11:59:23.373129+00:00"
+      "lastOkAt": "2026-12-05T21:18:00.071417+00:00"
     },
     {
       "name": "RBI notifications",
       "url": "https://www.rbi.org.in/notifications_rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-05T11:59:23.373129+00:00"
+      "lastOkAt": "2026-12-05T21:18:00.071417+00:00"
     },
     {
       "name": "SEBI",
       "url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&ssid=7&smid=0",
       "ok": true,
-      "lastOkAt": "2026-12-05T11:59:23.373129+00:00"
+      "lastOkAt": "2026-12-05T21:18:00.071417+00:00"
     },
     {
       "name": "NSE",
       "url": "https://nsearchives.nseindia.com/content/RSS/Circulars.xml",
       "ok": true,
-      "lastOkAt": "2026-12-05T11:59:23.373129+00:00"
+      "lastOkAt": "2026-12-05T21:18:00.071417+00:00"
     },
     {
       "name": "PIB",
       "url": "https://www.pib.gov.in/allRel.aspx?reg=3&lang=1",
       "ok": true,
-      "lastOkAt": "2026-12-05T11:59:23.373129+00:00"
+      "lastOkAt": "2026-12-05T21:18:00.071417+00:00"
     },
     {
       "name": "BSE",
       "url": "https://www.bseindia.com/data/xml/notices.xml",
       "ok": true,
-      "lastOkAt": "2026-12-05T11:59:23.373129+00:00"
+      "lastOkAt": "2026-12-05T21:18:00.071417+00:00"
     }
   ],
   "announcements": [
@@ -140,6 +140,19 @@
       "ministry": "Reserve Bank of India",
       "publishedAt": "2026-12-04T10:25:00+00:00",
       "tags": []
+    },
+    {
+      "id": "itd-11986",
+      "title": "CBDT has notified Form No. 173B for non-residents to furnish annual information for claiming exemption under Schedule IV [Table: Sl. No. 13B] of the Income-tax Act, 2025, by inserting Rule 281B in the Income-tax Rules, 2026, with effect from the date of publication in the Official Gazette.",
+      "sourceUrl": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-no-156-2026.pdf",
+      "category": "INCOME_TAX",
+      "summary": "CBDT has notified Form No. 173B for non-residents to furnish annual information for claiming exemption under Schedule IV [Table: Sl. No. 13B] of the Income-tax Act, 2025, by inserting Rule 281B in the Income-tax Rules, 2026, with effect from the date of publication in the Official Gazette.",
+      "ministry": "Income Tax Department",
+      "publishedAt": "2026-12-04T06:44:23+00:00",
+      "reference": "Notification No. 156/2026 dated 30 November 2026",
+      "tags": [
+        "NRI"
+      ]
     },
     {
       "id": "rbin-13776",
@@ -270,6 +283,28 @@
       "tags": [
         "INVESTOR"
       ]
+    },
+    {
+      "id": "itd-11985",
+      "title": "CBDT has notified Form No. 180A for the New Development Bank (NDB) to furnish annual information for claiming exemption under Schedule VII [Table: Sl. No. 49] of the Income-tax Act, 2025, by inserting Rule 288A in the Income-tax Rules, 2026, with effect from the date of publication in the Official Gazette.",
+      "sourceUrl": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-11/Notification-No-155-2026.pdf",
+      "category": "INCOME_TAX",
+      "summary": "CBDT has notified Form No. 180A for the New Development Bank (NDB) to furnish annual information for claiming exemption under Schedule VII [Table: Sl. No. 49] of the Income-tax Act, 2025, by inserting Rule 288A in the Income-tax Rules, 2026, with effect from the date of publication in the Official Gazette.",
+      "ministry": "Income Tax Department",
+      "publishedAt": "2026-12-02T05:31:40+00:00",
+      "reference": "Notification No. 155/2026 dated 27 November 2026",
+      "tags": []
+    },
+    {
+      "id": "itd-11984",
+      "title": "CBDT has notified a transfer pricing tolerance range of 1% for wholesale trading and 3% for all other cases for Assessment Year 2026-27, under the Income-tax (Removal of Difficulties) Order, 2026, with retrospective applicability to the tax year ending 31 March 2026.",
+      "sourceUrl": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-11/Notification-no-153-2026.pdf",
+      "category": "INCOME_TAX",
+      "summary": "CBDT has notified a transfer pricing tolerance range of 1% for wholesale trading and 3% for all other cases for Assessment Year 2026-27, under the Income-tax (Removal of Difficulties) Order, 2026, with retrospective applicability to the tax year ending 31 March 2026.",
+      "ministry": "Income Tax Department",
+      "publishedAt": "2026-12-02T05:31:37+00:00",
+      "reference": "Notification No. 153/2026 dated 25 November 2026",
+      "tags": []
     },
     {
       "id": "sebi-99682",
