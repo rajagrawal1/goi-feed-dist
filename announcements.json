@@ -1,9 +1,9 @@
 {
   "schemaVersion": 4,
   "tagsRulesVersion": 6,
-  "generatedAt": "2026-12-11T01:53:20.876912+00:00",
-  "version": 1796954000,
-  "expires": "2026-12-18T01:53:20Z",
+  "generatedAt": "2026-12-11T17:54:48.615528+00:00",
+  "version": 1797011688,
+  "expires": "2026-12-18T17:54:48Z",
   "keyId": "433255ec77dedacb",
   "source": "Income Tax Department (incometax.gov.in), GST Network (gst.gov.in), Reserve Bank of India (rbi.org.in), RBI notifications (rbi.org.in), SEBI (sebi.gov.in), NSE (nseindia.com), PIB (pib.gov.in), BSE (bseindia.com)",
   "sources": [
@@ -11,52 +11,101 @@
       "name": "Income Tax Department",
       "url": "https://www.incometax.gov.in/iec/foportal/rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-11T01:53:20.876912+00:00"
+      "lastOkAt": "2026-12-11T17:54:48.615528+00:00"
     },
     {
       "name": "GST Network",
       "url": "https://www.gst.gov.in/fomessage/newsupdates",
       "ok": true,
-      "lastOkAt": "2026-12-11T01:53:20.876912+00:00"
+      "lastOkAt": "2026-12-11T17:54:48.615528+00:00"
     },
     {
       "name": "Reserve Bank of India",
       "url": "https://www.rbi.org.in/pressreleases_rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-11T01:53:20.876912+00:00"
+      "lastOkAt": "2026-12-11T17:54:48.615528+00:00"
     },
     {
       "name": "RBI notifications",
       "url": "https://www.rbi.org.in/notifications_rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-11T01:53:20.876912+00:00"
+      "lastOkAt": "2026-12-11T17:54:48.615528+00:00"
     },
     {
       "name": "SEBI",
       "url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&ssid=7&smid=0",
       "ok": true,
-      "lastOkAt": "2026-12-11T01:53:20.876912+00:00"
+      "lastOkAt": "2026-12-11T17:54:48.615528+00:00"
     },
     {
       "name": "NSE",
       "url": "https://nsearchives.nseindia.com/content/RSS/Circulars.xml",
       "ok": true,
-      "lastOkAt": "2026-12-11T01:53:20.876912+00:00"
+      "lastOkAt": "2026-12-11T17:54:48.615528+00:00"
     },
     {
       "name": "PIB",
       "url": "https://www.pib.gov.in/allRel.aspx?reg=3&lang=1",
       "ok": true,
-      "lastOkAt": "2026-12-11T01:53:20.876912+00:00"
+      "lastOkAt": "2026-12-11T17:54:48.615528+00:00"
     },
     {
       "name": "BSE",
       "url": "https://www.bseindia.com/data/xml/notices.xml",
       "ok": true,
-      "lastOkAt": "2026-12-11T01:53:20.876912+00:00"
+      "lastOkAt": "2026-12-11T17:54:48.615528+00:00"
     }
   ],
   "announcements": [
+    {
+      "id": "bse-20261211-16",
+      "title": "Mock Trading from Disaster Recovery (DR) site on Saturday, December 12, 2026, for Commodity Derivatives segment",
+      "sourceUrl": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261211-16/20261211-16.pdf",
+      "category": "MARKETS",
+      "summary": "",
+      "ministry": "BSE Limited",
+      "publishedAt": "2026-12-11T11:03:07+00:00",
+      "tags": [
+        "FNO_TRADER"
+      ]
+    },
+    {
+      "id": "bse-20261211-15",
+      "title": "Mock Trading from Disaster Recovery (DR) site on Saturday, December 12, 2026, for Currency Derivatives segment",
+      "sourceUrl": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261211-15/20261211-15.pdf",
+      "category": "MARKETS",
+      "summary": "",
+      "ministry": "BSE Limited",
+      "publishedAt": "2026-12-11T11:02:44+00:00",
+      "tags": [
+        "FNO_TRADER"
+      ]
+    },
+    {
+      "id": "bse-20261211-14",
+      "title": "Mock Trading from Disaster Recovery (DR) site on Saturday, December 12, 2026, for Equity Derivatives segment",
+      "sourceUrl": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261211-14/20261211-14.pdf",
+      "category": "MARKETS",
+      "summary": "",
+      "ministry": "BSE Limited",
+      "publishedAt": "2026-12-11T11:02:14+00:00",
+      "tags": [
+        "FNO_TRADER"
+      ]
+    },
+    {
+      "id": "pib-2348278",
+      "title": "Government of India and ADB sign three loan agreements worth over $366 million for development projects in Karnataka, Nagaland and Sikkim",
+      "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348278&reg=3&lang=1",
+      "category": "GENERAL",
+      "summary": "",
+      "ministry": "Press Information Bureau",
+      "publishedAt": "2026-12-11T09:53:00+00:00",
+      "titleHi": "भारत सरकार और एडीबी ने कर्नाटक, नगालैंड और सिक्किम में विकास परियोजनाओं के लिए 366 मिलियन डॉलर से अधिक के तीन ऋण समझौतों पर हस्ताक्षर किए",
+      "tags": [
+        "BORROWER"
+      ]
+    },
     {
       "id": "rbi-64174",
       "title": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2019-20 Series I due on December 11, 2026",
@@ -156,6 +205,45 @@
       "ministry": "Reserve Bank of India",
       "publishedAt": "2026-12-08T03:45:00+00:00",
       "tags": []
+    },
+    {
+      "id": "itd-12008",
+      "title": "CBDT has notified the Joint Secretary (Budget), Department of Economic Affairs, Ministry of Finance, as the designated authority for sharing information regarding the review of National Small Savings Fund (NSSF) account holders, including Public Provident Fund (PPF) and Sukanya Samriddhi Accounts, under section 258(1)(b) of the Income-tax Act, 2025.",
+      "sourceUrl": "http://www.incometax.gov.in/iec/foportal/latest-news/12008",
+      "category": "INCOME_TAX",
+      "summary": "CBDT has notified the Joint Secretary (Budget), Department of Economic Affairs, Ministry of Finance, as the designated authority for sharing information regarding the review of National Small Savings Fund (NSSF) account holders, including Public Provident Fund (PPF) and Sukanya Samriddhi Accounts, under section 258(1)(b) of the Income-tax Act, 2025.",
+      "ministry": "Income Tax Department",
+      "publishedAt": "2026-12-07T14:49:39+00:00",
+      "reference": "Notification No. 163/2026 dated 4 December 2026",
+      "tags": [
+        "SAVER"
+      ]
+    },
+    {
+      "id": "itd-12007",
+      "title": "CBDT has notified the Income-tax (Removal of Difficulties) Second Order, 2026, extending the applicability of Rule 75 of the Income-tax Rules, 2026, for verification of non-resident status while claiming double taxation relief under section 90 of the Income-tax Act, 1961, for A.Y. 2026-27 and earlier assessment years, with effect from the date of publication in the Official Gazette.",
+      "sourceUrl": "http://www.incometax.gov.in/iec/foportal/latest-news/12007",
+      "category": "INCOME_TAX",
+      "summary": "CBDT has notified the Income-tax (Removal of Difficulties) Second Order, 2026, extending the applicability of Rule 75 of the Income-tax Rules, 2026, for verification of non-resident status while claiming double taxation relief under section 90 of the Income-tax Act, 1961, for A.Y. 2026-27 and earlier assessment years, with effect from the date of publication in the Official Gazette.",
+      "ministry": "Income Tax Department",
+      "publishedAt": "2026-12-07T14:49:37+00:00",
+      "reference": "Notification No. 162/2026 dated 4 December 2026",
+      "tags": [
+        "NRI"
+      ]
+    },
+    {
+      "id": "itd-12006",
+      "title": "CBDT has notified revised Rule 75 and Forms No. 41 and 41A for non-residents to furnish documents and information for claiming double taxation relief under section 159(1) and (2) of the Income-tax Act, 2025, including verification of residential status and investment-related disclosures, with effect from the date of publication in the Official Gazette.",
+      "sourceUrl": "http://www.incometax.gov.in/iec/foportal/latest-news/12006",
+      "category": "INCOME_TAX",
+      "summary": "CBDT has notified revised Rule 75 and Forms No. 41 and 41A for non-residents to furnish documents and information for claiming double taxation relief under section 159(1) and (2) of the Income-tax Act, 2025, including verification of residential status and investment-related disclosures, with effect from the date of publication in the Official Gazette.",
+      "ministry": "Income Tax Department",
+      "publishedAt": "2026-12-07T14:49:35+00:00",
+      "reference": "Notification No. 161/2026 dated 4 December 2026",
+      "tags": [
+        "NRI"
+      ]
     },
     {
       "id": "rbi-64144",
