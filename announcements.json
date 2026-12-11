@@ -1,9 +1,9 @@
 {
   "schemaVersion": 4,
   "tagsRulesVersion": 6,
-  "generatedAt": "2026-12-10T09:58:44.554611+00:00",
-  "version": 1796896724,
-  "expires": "2026-12-17T09:58:44Z",
+  "generatedAt": "2026-12-11T01:53:20.876912+00:00",
+  "version": 1796954000,
+  "expires": "2026-12-18T01:53:20Z",
   "keyId": "433255ec77dedacb",
   "source": "Income Tax Department (incometax.gov.in), GST Network (gst.gov.in), Reserve Bank of India (rbi.org.in), RBI notifications (rbi.org.in), SEBI (sebi.gov.in), NSE (nseindia.com), PIB (pib.gov.in), BSE (bseindia.com)",
   "sources": [
@@ -11,52 +11,107 @@
       "name": "Income Tax Department",
       "url": "https://www.incometax.gov.in/iec/foportal/rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-10T09:58:44.554611+00:00"
+      "lastOkAt": "2026-12-11T01:53:20.876912+00:00"
     },
     {
       "name": "GST Network",
       "url": "https://www.gst.gov.in/fomessage/newsupdates",
       "ok": true,
-      "lastOkAt": "2026-12-10T09:58:44.554611+00:00"
+      "lastOkAt": "2026-12-11T01:53:20.876912+00:00"
     },
     {
       "name": "Reserve Bank of India",
       "url": "https://www.rbi.org.in/pressreleases_rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-10T09:58:44.554611+00:00"
+      "lastOkAt": "2026-12-11T01:53:20.876912+00:00"
     },
     {
       "name": "RBI notifications",
       "url": "https://www.rbi.org.in/notifications_rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-10T09:58:44.554611+00:00"
+      "lastOkAt": "2026-12-11T01:53:20.876912+00:00"
     },
     {
       "name": "SEBI",
       "url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&ssid=7&smid=0",
       "ok": true,
-      "lastOkAt": "2026-12-10T09:58:44.554611+00:00"
+      "lastOkAt": "2026-12-11T01:53:20.876912+00:00"
     },
     {
       "name": "NSE",
       "url": "https://nsearchives.nseindia.com/content/RSS/Circulars.xml",
       "ok": true,
-      "lastOkAt": "2026-12-10T09:58:44.554611+00:00"
+      "lastOkAt": "2026-12-11T01:53:20.876912+00:00"
     },
     {
       "name": "PIB",
       "url": "https://www.pib.gov.in/allRel.aspx?reg=3&lang=1",
       "ok": true,
-      "lastOkAt": "2026-12-10T09:58:44.554611+00:00"
+      "lastOkAt": "2026-12-11T01:53:20.876912+00:00"
     },
     {
       "name": "BSE",
       "url": "https://www.bseindia.com/data/xml/notices.xml",
       "ok": true,
-      "lastOkAt": "2026-12-10T09:58:44.554611+00:00"
+      "lastOkAt": "2026-12-11T01:53:20.876912+00:00"
     }
   ],
   "announcements": [
+    {
+      "id": "rbi-64174",
+      "title": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2019-20 Series I due on December 11, 2026",
+      "sourceUrl": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64174",
+      "category": "RATES",
+      "summary": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2019-20 Series I due on December 11, 2026",
+      "ministry": "Reserve Bank of India",
+      "publishedAt": "2026-12-10T12:55:00+00:00",
+      "tags": [
+        "INVESTOR",
+        "SAVER"
+      ]
+    },
+    {
+      "id": "rbin-13785",
+      "title": "Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) Repeal Directions, 2026",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13785&Mode=0",
+      "category": "RATES",
+      "summary": "Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) Repeal Directions, 2026",
+      "ministry": "Reserve Bank of India",
+      "publishedAt": "2026-12-10T12:30:00+00:00",
+      "tags": []
+    },
+    {
+      "id": "rbin-13784",
+      "title": "Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) – Amendment Directions, 2026",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13784&Mode=0",
+      "category": "RATES",
+      "summary": "Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) – Amendment Directions, 2026",
+      "ministry": "Reserve Bank of India",
+      "publishedAt": "2026-12-10T12:30:00+00:00",
+      "tags": [
+        "BORROWER"
+      ]
+    },
+    {
+      "id": "rbin-13783",
+      "title": "Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13783&Mode=0",
+      "category": "RATES",
+      "summary": "Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026",
+      "ministry": "Reserve Bank of India",
+      "publishedAt": "2026-12-10T12:30:00+00:00",
+      "tags": []
+    },
+    {
+      "id": "rbin-13782",
+      "title": "Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0",
+      "category": "RATES",
+      "summary": "Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026",
+      "ministry": "Reserve Bank of India",
+      "publishedAt": "2026-12-10T10:10:00+00:00",
+      "tags": []
+    },
     {
       "id": "rbin-13781",
       "title": "Re-organisation of districts in the NCT of Delhi - Lead Bank responsibility - North East district",
