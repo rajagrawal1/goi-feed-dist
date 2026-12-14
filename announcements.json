@@ -1,9 +1,9 @@
 {
   "schemaVersion": 4,
   "tagsRulesVersion": 6,
-  "generatedAt": "2026-12-13T17:46:51.151546+00:00",
-  "version": 1797184011,
-  "expires": "2026-12-20T17:46:51Z",
+  "generatedAt": "2026-12-14T11:13:22.317147+00:00",
+  "version": 1797246802,
+  "expires": "2026-12-21T11:13:22Z",
   "keyId": "433255ec77dedacb",
   "source": "Income Tax Department (incometax.gov.in), GST Network (gst.gov.in), Reserve Bank of India (rbi.org.in), RBI notifications (rbi.org.in), SEBI (sebi.gov.in), NSE (nseindia.com), PIB (pib.gov.in), BSE (bseindia.com)",
   "sources": [
@@ -11,52 +11,76 @@
       "name": "Income Tax Department",
       "url": "https://www.incometax.gov.in/iec/foportal/rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-13T17:46:51.151546+00:00"
+      "lastOkAt": "2026-12-14T11:13:22.317147+00:00"
     },
     {
       "name": "GST Network",
       "url": "https://www.gst.gov.in/fomessage/newsupdates",
       "ok": true,
-      "lastOkAt": "2026-12-13T17:46:51.151546+00:00"
+      "lastOkAt": "2026-12-14T11:13:22.317147+00:00"
     },
     {
       "name": "Reserve Bank of India",
       "url": "https://www.rbi.org.in/pressreleases_rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-13T17:46:51.151546+00:00"
+      "lastOkAt": "2026-12-14T11:13:22.317147+00:00"
     },
     {
       "name": "RBI notifications",
       "url": "https://www.rbi.org.in/notifications_rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-13T17:46:51.151546+00:00"
+      "lastOkAt": "2026-12-14T11:13:22.317147+00:00"
     },
     {
       "name": "SEBI",
       "url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&ssid=7&smid=0",
       "ok": true,
-      "lastOkAt": "2026-12-13T17:46:51.151546+00:00"
+      "lastOkAt": "2026-12-14T11:13:22.317147+00:00"
     },
     {
       "name": "NSE",
       "url": "https://nsearchives.nseindia.com/content/RSS/Circulars.xml",
       "ok": true,
-      "lastOkAt": "2026-12-13T17:46:51.151546+00:00"
+      "lastOkAt": "2026-12-14T11:13:22.317147+00:00"
     },
     {
       "name": "PIB",
       "url": "https://www.pib.gov.in/allRel.aspx?reg=3&lang=1",
       "ok": true,
-      "lastOkAt": "2026-12-13T17:46:51.151546+00:00"
+      "lastOkAt": "2026-12-14T11:13:22.317147+00:00"
     },
     {
       "name": "BSE",
       "url": "https://www.bseindia.com/data/xml/notices.xml",
       "ok": true,
-      "lastOkAt": "2026-12-13T17:46:51.151546+00:00"
+      "lastOkAt": "2026-12-14T11:13:22.317147+00:00"
     }
   ],
   "announcements": [
+    {
+      "id": "bse-20261214-3",
+      "title": "Live trading Session from Disaster Recovery (DR) site – Debt Segment (NDS-RST)",
+      "sourceUrl": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261214-3/20261214-3.pdf",
+      "category": "MARKETS",
+      "summary": "",
+      "ministry": "BSE Limited",
+      "publishedAt": "2026-12-14T04:10:42+00:00",
+      "tags": [
+        "INVESTOR"
+      ]
+    },
+    {
+      "id": "bse-20261214-1",
+      "title": "Live trading Session from Disaster Recovery (DR) site – Equity, Equity Derivatives, SLB, Currency Derivatives, Commodity Derivatives, Electronic Gold Receipts Segment",
+      "sourceUrl": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261214-1/20261214-1.pdf",
+      "category": "MARKETS",
+      "summary": "",
+      "ministry": "BSE Limited",
+      "publishedAt": "2026-12-14T02:30:05+00:00",
+      "tags": [
+        "INVESTOR"
+      ]
+    },
     {
       "id": "bse-20261211-16",
       "title": "Mock Trading from Disaster Recovery (DR) site on Saturday, December 12, 2026, for Commodity Derivatives segment",
