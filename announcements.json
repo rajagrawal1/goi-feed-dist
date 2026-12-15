@@ -1,9 +1,9 @@
 {
   "schemaVersion": 4,
   "tagsRulesVersion": 6,
-  "generatedAt": "2026-12-15T13:19:37.861636+00:00",
-  "version": 1797340777,
-  "expires": "2026-12-22T13:19:37Z",
+  "generatedAt": "2026-12-15T23:10:11.472036+00:00",
+  "version": 1797376211,
+  "expires": "2026-12-22T23:10:11Z",
   "keyId": "433255ec77dedacb",
   "source": "Income Tax Department (incometax.gov.in), GST Network (gst.gov.in), Reserve Bank of India (rbi.org.in), RBI notifications (rbi.org.in), SEBI (sebi.gov.in), NSE (nseindia.com), PIB (pib.gov.in), BSE (bseindia.com)",
   "sources": [
@@ -11,52 +11,122 @@
       "name": "Income Tax Department",
       "url": "https://www.incometax.gov.in/iec/foportal/rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-15T13:19:37.861636+00:00"
+      "lastOkAt": "2026-12-15T23:10:11.472036+00:00"
     },
     {
       "name": "GST Network",
       "url": "https://www.gst.gov.in/fomessage/newsupdates",
       "ok": true,
-      "lastOkAt": "2026-12-15T13:19:37.861636+00:00"
+      "lastOkAt": "2026-12-15T23:10:11.472036+00:00"
     },
     {
       "name": "Reserve Bank of India",
       "url": "https://www.rbi.org.in/pressreleases_rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-15T13:19:37.861636+00:00"
+      "lastOkAt": "2026-12-15T23:10:11.472036+00:00"
     },
     {
       "name": "RBI notifications",
       "url": "https://www.rbi.org.in/notifications_rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-15T13:19:37.861636+00:00"
+      "lastOkAt": "2026-12-15T23:10:11.472036+00:00"
     },
     {
       "name": "SEBI",
       "url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&ssid=7&smid=0",
       "ok": true,
-      "lastOkAt": "2026-12-15T13:19:37.861636+00:00"
+      "lastOkAt": "2026-12-15T23:10:11.472036+00:00"
     },
     {
       "name": "NSE",
       "url": "https://nsearchives.nseindia.com/content/RSS/Circulars.xml",
       "ok": true,
-      "lastOkAt": "2026-12-15T13:19:37.861636+00:00"
+      "lastOkAt": "2026-12-15T23:10:11.472036+00:00"
     },
     {
       "name": "PIB",
       "url": "https://www.pib.gov.in/allRel.aspx?reg=3&lang=1",
       "ok": true,
-      "lastOkAt": "2026-12-15T13:19:37.861636+00:00"
+      "lastOkAt": "2026-12-15T23:10:11.472036+00:00"
     },
     {
       "name": "BSE",
       "url": "https://www.bseindia.com/data/xml/notices.xml",
-      "ok": true,
+      "ok": false,
       "lastOkAt": "2026-12-15T13:19:37.861636+00:00"
     }
   ],
   "announcements": [
+    {
+      "id": "rbin-13793",
+      "title": "Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Amendment Directions, 2026",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13793&Mode=0",
+      "category": "RATES",
+      "summary": "Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Amendment Directions, 2026",
+      "ministry": "Reserve Bank of India",
+      "publishedAt": "2026-12-15T13:50:00+00:00",
+      "tags": []
+    },
+    {
+      "id": "rbin-13792",
+      "title": "Reserve Bank of India (Urban Co-operative Banks - Branch Authorisation) Amendment Directions, 2026",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13792&Mode=0",
+      "category": "RATES",
+      "summary": "Reserve Bank of India (Urban Co-operative Banks - Branch Authorisation) Amendment Directions, 2026",
+      "ministry": "Reserve Bank of India",
+      "publishedAt": "2026-12-15T13:50:00+00:00",
+      "tags": []
+    },
+    {
+      "id": "rbin-13791",
+      "title": "Reserve Bank of India (Regional Rural Banks - Branch Authorisation) Amendment Directions, 2026",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13791&Mode=0",
+      "category": "RATES",
+      "summary": "Reserve Bank of India (Regional Rural Banks - Branch Authorisation) Amendment Directions, 2026",
+      "ministry": "Reserve Bank of India",
+      "publishedAt": "2026-12-15T13:50:00+00:00",
+      "tags": []
+    },
+    {
+      "id": "rbin-13790",
+      "title": "Reserve Bank of India (Local Area Banks - Branch Authorisation) Amendment Directions, 2026",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13790&Mode=0",
+      "category": "RATES",
+      "summary": "Reserve Bank of India (Local Area Banks - Branch Authorisation) Amendment Directions, 2026",
+      "ministry": "Reserve Bank of India",
+      "publishedAt": "2026-12-15T13:50:00+00:00",
+      "tags": []
+    },
+    {
+      "id": "rbin-13789",
+      "title": "Reserve Bank of India (Payments Banks - Branch Authorisation) Amendment Directions, 2026",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13789&Mode=0",
+      "category": "RATES",
+      "summary": "Reserve Bank of India (Payments Banks - Branch Authorisation) Amendment Directions, 2026",
+      "ministry": "Reserve Bank of India",
+      "publishedAt": "2026-12-15T13:50:00+00:00",
+      "tags": []
+    },
+    {
+      "id": "rbin-13788",
+      "title": "Reserve Bank of India (Small Finance Banks - Branch Authorisation) Amendment Directions, 2026",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13788&Mode=0",
+      "category": "RATES",
+      "summary": "Reserve Bank of India (Small Finance Banks - Branch Authorisation) Amendment Directions, 2026",
+      "ministry": "Reserve Bank of India",
+      "publishedAt": "2026-12-15T13:50:00+00:00",
+      "tags": []
+    },
+    {
+      "id": "rbin-13787",
+      "title": "Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13787&Mode=0",
+      "category": "RATES",
+      "summary": "Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026",
+      "ministry": "Reserve Bank of India",
+      "publishedAt": "2026-12-15T13:50:00+00:00",
+      "tags": []
+    },
     {
       "id": "rbi-64199",
       "title": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2020-21 Series III due on December 16, 2026",
@@ -78,6 +148,7 @@
       "summary": "",
       "ministry": "Press Information Bureau",
       "publishedAt": "2026-12-15T12:42:00+00:00",
+      "titleHi": "भारत सरकार और एडीबी ने कर्नाटक में ग्रामीण सड़कों में सुधार और त्रिपुरा में किफायती स्वच्छ बिजली उपलब्ध कराने के लिए 51.683 करोड़ डॉलर के ऋण समझौतों पर हस्ताक्षर किए",
       "tags": [
         "BORROWER"
       ]
