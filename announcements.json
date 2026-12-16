@@ -1,9 +1,9 @@
 {
   "schemaVersion": 4,
   "tagsRulesVersion": 6,
-  "generatedAt": "2026-12-15T23:10:11.472036+00:00",
-  "version": 1797376211,
-  "expires": "2026-12-22T23:10:11Z",
+  "generatedAt": "2026-12-16T14:25:45.311418+00:00",
+  "version": 1797431145,
+  "expires": "2026-12-23T14:25:45Z",
   "keyId": "433255ec77dedacb",
   "source": "Income Tax Department (incometax.gov.in), GST Network (gst.gov.in), Reserve Bank of India (rbi.org.in), RBI notifications (rbi.org.in), SEBI (sebi.gov.in), NSE (nseindia.com), PIB (pib.gov.in), BSE (bseindia.com)",
   "sources": [
@@ -11,52 +11,62 @@
       "name": "Income Tax Department",
       "url": "https://www.incometax.gov.in/iec/foportal/rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-15T23:10:11.472036+00:00"
+      "lastOkAt": "2026-12-16T14:25:45.311418+00:00"
     },
     {
       "name": "GST Network",
       "url": "https://www.gst.gov.in/fomessage/newsupdates",
       "ok": true,
-      "lastOkAt": "2026-12-15T23:10:11.472036+00:00"
+      "lastOkAt": "2026-12-16T14:25:45.311418+00:00"
     },
     {
       "name": "Reserve Bank of India",
       "url": "https://www.rbi.org.in/pressreleases_rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-15T23:10:11.472036+00:00"
+      "lastOkAt": "2026-12-16T14:25:45.311418+00:00"
     },
     {
       "name": "RBI notifications",
       "url": "https://www.rbi.org.in/notifications_rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-15T23:10:11.472036+00:00"
+      "lastOkAt": "2026-12-16T14:25:45.311418+00:00"
     },
     {
       "name": "SEBI",
       "url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&ssid=7&smid=0",
       "ok": true,
-      "lastOkAt": "2026-12-15T23:10:11.472036+00:00"
+      "lastOkAt": "2026-12-16T14:25:45.311418+00:00"
     },
     {
       "name": "NSE",
       "url": "https://nsearchives.nseindia.com/content/RSS/Circulars.xml",
       "ok": true,
-      "lastOkAt": "2026-12-15T23:10:11.472036+00:00"
+      "lastOkAt": "2026-12-16T14:25:45.311418+00:00"
     },
     {
       "name": "PIB",
       "url": "https://www.pib.gov.in/allRel.aspx?reg=3&lang=1",
       "ok": true,
-      "lastOkAt": "2026-12-15T23:10:11.472036+00:00"
+      "lastOkAt": "2026-12-16T14:25:45.311418+00:00"
     },
     {
       "name": "BSE",
       "url": "https://www.bseindia.com/data/xml/notices.xml",
-      "ok": false,
-      "lastOkAt": "2026-12-15T13:19:37.861636+00:00"
+      "ok": true,
+      "lastOkAt": "2026-12-16T14:25:45.311418+00:00"
     }
   ],
   "announcements": [
+    {
+      "id": "sebi-106309",
+      "title": "Framework for Electronic Gold Receipts and Standard Operating Procedures for providing Vaulting Services for bullion underlying the bullion related instruments",
+      "sourceUrl": "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-electronic-gold-receipts-and-standard-operating-procedures-for-providing-vaulting-services-for-bullion-underlying-the-bullion-related-instruments_106309.html",
+      "category": "MARKETS",
+      "summary": "Framework for Electronic Gold Receipts and Standard Operating Procedures for providing Vaulting Services for bullion underlying the bullion related instruments",
+      "ministry": "Securities and Exchange Board of India",
+      "publishedAt": "2026-12-15T18:30:00+00:00",
+      "tags": []
+    },
     {
       "id": "rbin-13793",
       "title": "Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Amendment Directions, 2026",
