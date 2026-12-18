@@ -1,9 +1,9 @@
 {
   "schemaVersion": 4,
   "tagsRulesVersion": 6,
-  "generatedAt": "2026-12-17T18:27:04.772192+00:00",
-  "version": 1797532024,
-  "expires": "2026-12-24T18:27:04Z",
+  "generatedAt": "2026-12-18T09:38:43.271652+00:00",
+  "version": 1797586723,
+  "expires": "2026-12-25T09:38:43Z",
   "keyId": "433255ec77dedacb",
   "source": "Income Tax Department (incometax.gov.in), GST Network (gst.gov.in), Reserve Bank of India (rbi.org.in), RBI notifications (rbi.org.in), SEBI (sebi.gov.in), NSE (nseindia.com), PIB (pib.gov.in), BSE (bseindia.com)",
   "sources": [
@@ -11,52 +11,76 @@
       "name": "Income Tax Department",
       "url": "https://www.incometax.gov.in/iec/foportal/rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-17T18:27:04.772192+00:00"
+      "lastOkAt": "2026-12-18T09:38:43.271652+00:00"
     },
     {
       "name": "GST Network",
       "url": "https://www.gst.gov.in/fomessage/newsupdates",
       "ok": true,
-      "lastOkAt": "2026-12-17T18:27:04.772192+00:00"
+      "lastOkAt": "2026-12-18T09:38:43.271652+00:00"
     },
     {
       "name": "Reserve Bank of India",
       "url": "https://www.rbi.org.in/pressreleases_rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-17T18:27:04.772192+00:00"
+      "lastOkAt": "2026-12-18T09:38:43.271652+00:00"
     },
     {
       "name": "RBI notifications",
       "url": "https://www.rbi.org.in/notifications_rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-17T18:27:04.772192+00:00"
+      "lastOkAt": "2026-12-18T09:38:43.271652+00:00"
     },
     {
       "name": "SEBI",
       "url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&ssid=7&smid=0",
       "ok": true,
-      "lastOkAt": "2026-12-17T18:27:04.772192+00:00"
+      "lastOkAt": "2026-12-18T09:38:43.271652+00:00"
     },
     {
       "name": "NSE",
       "url": "https://nsearchives.nseindia.com/content/RSS/Circulars.xml",
       "ok": true,
-      "lastOkAt": "2026-12-17T18:27:04.772192+00:00"
+      "lastOkAt": "2026-12-18T09:38:43.271652+00:00"
     },
     {
       "name": "PIB",
       "url": "https://www.pib.gov.in/allRel.aspx?reg=3&lang=1",
       "ok": true,
-      "lastOkAt": "2026-12-17T18:27:04.772192+00:00"
+      "lastOkAt": "2026-12-18T09:38:43.271652+00:00"
     },
     {
       "name": "BSE",
       "url": "https://www.bseindia.com/data/xml/notices.xml",
       "ok": true,
-      "lastOkAt": "2026-12-17T18:27:04.772192+00:00"
+      "lastOkAt": "2026-12-18T09:38:43.271652+00:00"
     }
   ],
   "announcements": [
+    {
+      "id": "bse-20261218-9",
+      "title": "Mock Trading on Saturday, December 19, 2026, for Commodity Derivatives segment",
+      "sourceUrl": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261218-9/20261218-9.pdf",
+      "category": "MARKETS",
+      "summary": "",
+      "ministry": "BSE Limited",
+      "publishedAt": "2026-12-18T08:04:29+00:00",
+      "tags": [
+        "FNO_TRADER"
+      ]
+    },
+    {
+      "id": "bse-20261218-8",
+      "title": "Mock Trading on Saturday, December 19, 2026, for Equity Derivatives segment",
+      "sourceUrl": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261218-8/20261218-8.pdf",
+      "category": "MARKETS",
+      "summary": "",
+      "ministry": "BSE Limited",
+      "publishedAt": "2026-12-18T08:04:26+00:00",
+      "tags": [
+        "FNO_TRADER"
+      ]
+    },
     {
       "id": "bse-20261217-38",
       "title": "Guidelines in pursuance of amendment to SEBI KYC (Know Your Client) Registration Agency (KRA) Regulations, 2011",
