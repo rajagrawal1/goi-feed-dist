@@ -1,9 +1,9 @@
 {
   "schemaVersion": 4,
   "tagsRulesVersion": 6,
-  "generatedAt": "2026-12-18T09:38:43.271652+00:00",
-  "version": 1797586723,
-  "expires": "2026-12-25T09:38:43Z",
+  "generatedAt": "2026-12-18T18:08:30.184109+00:00",
+  "version": 1797617310,
+  "expires": "2026-12-25T18:08:30Z",
   "keyId": "433255ec77dedacb",
   "source": "Income Tax Department (incometax.gov.in), GST Network (gst.gov.in), Reserve Bank of India (rbi.org.in), RBI notifications (rbi.org.in), SEBI (sebi.gov.in), NSE (nseindia.com), PIB (pib.gov.in), BSE (bseindia.com)",
   "sources": [
@@ -11,52 +11,65 @@
       "name": "Income Tax Department",
       "url": "https://www.incometax.gov.in/iec/foportal/rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-18T09:38:43.271652+00:00"
+      "lastOkAt": "2026-12-18T18:08:30.184109+00:00"
     },
     {
       "name": "GST Network",
       "url": "https://www.gst.gov.in/fomessage/newsupdates",
       "ok": true,
-      "lastOkAt": "2026-12-18T09:38:43.271652+00:00"
+      "lastOkAt": "2026-12-18T18:08:30.184109+00:00"
     },
     {
       "name": "Reserve Bank of India",
       "url": "https://www.rbi.org.in/pressreleases_rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-18T09:38:43.271652+00:00"
+      "lastOkAt": "2026-12-18T18:08:30.184109+00:00"
     },
     {
       "name": "RBI notifications",
       "url": "https://www.rbi.org.in/notifications_rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-18T09:38:43.271652+00:00"
+      "lastOkAt": "2026-12-18T18:08:30.184109+00:00"
     },
     {
       "name": "SEBI",
       "url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&ssid=7&smid=0",
       "ok": true,
-      "lastOkAt": "2026-12-18T09:38:43.271652+00:00"
+      "lastOkAt": "2026-12-18T18:08:30.184109+00:00"
     },
     {
       "name": "NSE",
       "url": "https://nsearchives.nseindia.com/content/RSS/Circulars.xml",
       "ok": true,
-      "lastOkAt": "2026-12-18T09:38:43.271652+00:00"
+      "lastOkAt": "2026-12-18T18:08:30.184109+00:00"
     },
     {
       "name": "PIB",
       "url": "https://www.pib.gov.in/allRel.aspx?reg=3&lang=1",
       "ok": true,
-      "lastOkAt": "2026-12-18T09:38:43.271652+00:00"
+      "lastOkAt": "2026-12-18T18:08:30.184109+00:00"
     },
     {
       "name": "BSE",
       "url": "https://www.bseindia.com/data/xml/notices.xml",
       "ok": true,
-      "lastOkAt": "2026-12-18T09:38:43.271652+00:00"
+      "lastOkAt": "2026-12-18T18:08:30.184109+00:00"
     }
   ],
   "announcements": [
+    {
+      "id": "rbi-64220",
+      "title": "Minutes of the Monetary Policy Committee Meeting, December 2 to 4, 2026",
+      "sourceUrl": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220",
+      "category": "RATES",
+      "summary": "Minutes of the Monetary Policy Committee Meeting, December 2 to 4, 2026",
+      "ministry": "Reserve Bank of India",
+      "publishedAt": "2026-12-18T11:30:00+00:00",
+      "tags": [
+        "BORROWER",
+        "SAVER"
+      ]
+    },
     {
       "id": "bse-20261218-9",
       "title": "Mock Trading on Saturday, December 19, 2026, for Commodity Derivatives segment",
@@ -80,6 +93,16 @@
       "tags": [
         "FNO_TRADER"
       ]
+    },
+    {
+      "id": "sebi-106360",
+      "title": "Common Advertisement Code for Specified SEBI Regulated Entities",
+      "sourceUrl": "https://www.sebi.gov.in/legal/circulars/dec-2026/common-advertisement-code-for-specified-sebi-regulated-entities_106360.html",
+      "category": "MARKETS",
+      "summary": "Common Advertisement Code for Specified SEBI Regulated Entities",
+      "ministry": "Securities and Exchange Board of India",
+      "publishedAt": "2026-12-17T18:30:00+00:00",
+      "tags": []
     },
     {
       "id": "bse-20261217-38",
