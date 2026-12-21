@@ -1,9 +1,9 @@
 {
   "schemaVersion": 4,
   "tagsRulesVersion": 6,
-  "generatedAt": "2026-12-21T10:38:21.796806+00:00",
-  "version": 1797849501,
-  "expires": "2026-12-28T10:38:21Z",
+  "generatedAt": "2026-12-21T21:40:43.400539+00:00",
+  "version": 1797889243,
+  "expires": "2026-12-28T21:40:43Z",
   "keyId": "433255ec77dedacb",
   "source": "Income Tax Department (incometax.gov.in), GST Network (gst.gov.in), Reserve Bank of India (rbi.org.in), RBI notifications (rbi.org.in), SEBI (sebi.gov.in), NSE (nseindia.com), PIB (pib.gov.in), BSE (bseindia.com)",
   "sources": [
@@ -11,52 +11,62 @@
       "name": "Income Tax Department",
       "url": "https://www.incometax.gov.in/iec/foportal/rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-21T10:38:21.796806+00:00"
+      "lastOkAt": "2026-12-21T21:40:43.400539+00:00"
     },
     {
       "name": "GST Network",
       "url": "https://www.gst.gov.in/fomessage/newsupdates",
       "ok": true,
-      "lastOkAt": "2026-12-21T10:38:21.796806+00:00"
+      "lastOkAt": "2026-12-21T21:40:43.400539+00:00"
     },
     {
       "name": "Reserve Bank of India",
       "url": "https://www.rbi.org.in/pressreleases_rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-21T10:38:21.796806+00:00"
+      "lastOkAt": "2026-12-21T21:40:43.400539+00:00"
     },
     {
       "name": "RBI notifications",
       "url": "https://www.rbi.org.in/notifications_rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-21T10:38:21.796806+00:00"
+      "lastOkAt": "2026-12-21T21:40:43.400539+00:00"
     },
     {
       "name": "SEBI",
       "url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&ssid=7&smid=0",
       "ok": true,
-      "lastOkAt": "2026-12-21T10:38:21.796806+00:00"
+      "lastOkAt": "2026-12-21T21:40:43.400539+00:00"
     },
     {
       "name": "NSE",
       "url": "https://nsearchives.nseindia.com/content/RSS/Circulars.xml",
       "ok": true,
-      "lastOkAt": "2026-12-21T10:38:21.796806+00:00"
+      "lastOkAt": "2026-12-21T21:40:43.400539+00:00"
     },
     {
       "name": "PIB",
       "url": "https://www.pib.gov.in/allRel.aspx?reg=3&lang=1",
       "ok": true,
-      "lastOkAt": "2026-12-21T10:38:21.796806+00:00"
+      "lastOkAt": "2026-12-21T21:40:43.400539+00:00"
     },
     {
       "name": "BSE",
       "url": "https://www.bseindia.com/data/xml/notices.xml",
       "ok": true,
-      "lastOkAt": "2026-12-21T10:38:21.796806+00:00"
+      "lastOkAt": "2026-12-21T21:40:43.400539+00:00"
     }
   ],
   "announcements": [
+    {
+      "id": "rbin-13794",
+      "title": "Reserve Bank of India (Secondary Market Transactions in Government Securities) Directions, 2026",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13794&Mode=0",
+      "category": "RATES",
+      "summary": "Reserve Bank of India (Secondary Market Transactions in Government Securities) Directions, 2026",
+      "ministry": "Reserve Bank of India",
+      "publishedAt": "2026-12-21T12:10:00+00:00",
+      "tags": []
+    },
     {
       "id": "bse-20261221-1",
       "title": "Due Date Rate – Commodity Derivatives Segment – Expiry 18.12.2026",
@@ -67,6 +77,18 @@
       "publishedAt": "2026-12-21T03:10:55+00:00",
       "tags": [
         "FNO_TRADER"
+      ]
+    },
+    {
+      "id": "nse-78088",
+      "title": "Early redemption facility for SGBs held in Physical Mode - January 2027 - March 2027",
+      "sourceUrl": "https://nsearchives.nseindia.com/content/circulars/CML78088.zip",
+      "category": "MARKETS",
+      "summary": "",
+      "ministry": "National Stock Exchange of India",
+      "publishedAt": "2026-12-20T18:30:00+00:00",
+      "tags": [
+        "INVESTOR"
       ]
     },
     {
