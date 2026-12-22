@@ -1,9 +1,9 @@
 {
   "schemaVersion": 4,
   "tagsRulesVersion": 6,
-  "generatedAt": "2026-12-22T10:16:41.980901+00:00",
-  "version": 1797934601,
-  "expires": "2026-12-29T10:16:41Z",
+  "generatedAt": "2026-12-22T19:55:31.390093+00:00",
+  "version": 1797969331,
+  "expires": "2026-12-29T19:55:31Z",
   "keyId": "433255ec77dedacb",
   "source": "Income Tax Department (incometax.gov.in), GST Network (gst.gov.in), Reserve Bank of India (rbi.org.in), RBI notifications (rbi.org.in), SEBI (sebi.gov.in), NSE (nseindia.com), PIB (pib.gov.in), BSE (bseindia.com)",
   "sources": [
@@ -11,52 +11,112 @@
       "name": "Income Tax Department",
       "url": "https://www.incometax.gov.in/iec/foportal/rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-22T10:16:41.980901+00:00"
+      "lastOkAt": "2026-12-22T19:55:31.390093+00:00"
     },
     {
       "name": "GST Network",
       "url": "https://www.gst.gov.in/fomessage/newsupdates",
       "ok": true,
-      "lastOkAt": "2026-12-22T10:16:41.980901+00:00"
+      "lastOkAt": "2026-12-22T19:55:31.390093+00:00"
     },
     {
       "name": "Reserve Bank of India",
       "url": "https://www.rbi.org.in/pressreleases_rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-22T10:16:41.980901+00:00"
+      "lastOkAt": "2026-12-22T19:55:31.390093+00:00"
     },
     {
       "name": "RBI notifications",
       "url": "https://www.rbi.org.in/notifications_rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-22T10:16:41.980901+00:00"
+      "lastOkAt": "2026-12-22T19:55:31.390093+00:00"
     },
     {
       "name": "SEBI",
       "url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&ssid=7&smid=0",
       "ok": true,
-      "lastOkAt": "2026-12-22T10:16:41.980901+00:00"
+      "lastOkAt": "2026-12-22T19:55:31.390093+00:00"
     },
     {
       "name": "NSE",
       "url": "https://nsearchives.nseindia.com/content/RSS/Circulars.xml",
       "ok": true,
-      "lastOkAt": "2026-12-22T10:16:41.980901+00:00"
+      "lastOkAt": "2026-12-22T19:55:31.390093+00:00"
     },
     {
       "name": "PIB",
       "url": "https://www.pib.gov.in/allRel.aspx?reg=3&lang=1",
       "ok": true,
-      "lastOkAt": "2026-12-22T10:16:41.980901+00:00"
+      "lastOkAt": "2026-12-22T19:55:31.390093+00:00"
     },
     {
       "name": "BSE",
       "url": "https://www.bseindia.com/data/xml/notices.xml",
       "ok": true,
-      "lastOkAt": "2026-12-22T10:16:41.980901+00:00"
+      "lastOkAt": "2026-12-22T19:55:31.390093+00:00"
     }
   ],
   "announcements": [
+    {
+      "id": "bse-20261222-57",
+      "title": "Market Wide Position Limits for Equity Derivatives Segment",
+      "sourceUrl": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-57/20261222-57.pdf",
+      "category": "MARKETS",
+      "summary": "",
+      "ministry": "BSE Limited",
+      "publishedAt": "2026-12-22T15:18:49+00:00",
+      "tags": [
+        "FNO_TRADER"
+      ]
+    },
+    {
+      "id": "bse-20261222-56",
+      "title": "Surveillance Action w.r.t dealing with unsolicited videos and messages circulated in social media platforms - Update",
+      "sourceUrl": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-56/20261222-56.pdf",
+      "category": "MARKETS",
+      "summary": "",
+      "ministry": "BSE Limited",
+      "publishedAt": "2026-12-22T15:07:07+00:00",
+      "tags": [
+        "INVESTOR"
+      ]
+    },
+    {
+      "id": "bse-20261222-34",
+      "title": "Trading Holidays for the Calendar Year 2027 for Commodity Derivatives and Electronic Gold Receipts (EGR) Segment.",
+      "sourceUrl": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-34/20261222-34.pdf",
+      "category": "MARKETS",
+      "summary": "",
+      "ministry": "BSE Limited",
+      "publishedAt": "2026-12-22T12:41:14+00:00",
+      "tags": [
+        "INVESTOR"
+      ]
+    },
+    {
+      "id": "bse-20261222-24",
+      "title": "Settlement Holidays for the Calendar Year 2027",
+      "sourceUrl": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-24/20261222-24.pdf",
+      "category": "MARKETS",
+      "summary": "",
+      "ministry": "BSE Limited",
+      "publishedAt": "2026-12-22T11:26:18+00:00",
+      "tags": [
+        "INVESTOR"
+      ]
+    },
+    {
+      "id": "bse-20261222-18",
+      "title": "Trading Holidays for the Calendar Year 2027 for Currency Derivatives Segments and Debt Segment (NDS-RST and Tri Party Repo)",
+      "sourceUrl": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-18/20261222-18.pdf",
+      "category": "MARKETS",
+      "summary": "",
+      "ministry": "BSE Limited",
+      "publishedAt": "2026-12-22T10:50:34+00:00",
+      "tags": [
+        "INVESTOR"
+      ]
+    },
     {
       "id": "rbin-13805",
       "title": "Reserve Bank of India (Asset Reconstruction Companies) Second Amendment Directions, 2026",
@@ -169,6 +229,18 @@
       "publishedAt": "2026-12-22T08:20:49+00:00",
       "tags": [
         "INVESTOR"
+      ]
+    },
+    {
+      "id": "nse-78126",
+      "title": "Exclusion of Futures and Options contracts on NBCC",
+      "sourceUrl": "https://nsearchives.nseindia.com/content/circulars/FAOP78126.pdf",
+      "category": "MARKETS",
+      "summary": "",
+      "ministry": "National Stock Exchange of India",
+      "publishedAt": "2026-12-21T18:30:00+00:00",
+      "tags": [
+        "FNO_TRADER"
       ]
     },
     {
