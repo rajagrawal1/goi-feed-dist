@@ -1,9 +1,9 @@
 {
   "schemaVersion": 4,
   "tagsRulesVersion": 6,
-  "generatedAt": "2026-12-21T21:40:43.400539+00:00",
-  "version": 1797889243,
-  "expires": "2026-12-28T21:40:43Z",
+  "generatedAt": "2026-12-22T10:16:41.980901+00:00",
+  "version": 1797934601,
+  "expires": "2026-12-29T10:16:41Z",
   "keyId": "433255ec77dedacb",
   "source": "Income Tax Department (incometax.gov.in), GST Network (gst.gov.in), Reserve Bank of India (rbi.org.in), RBI notifications (rbi.org.in), SEBI (sebi.gov.in), NSE (nseindia.com), PIB (pib.gov.in), BSE (bseindia.com)",
   "sources": [
@@ -11,52 +11,166 @@
       "name": "Income Tax Department",
       "url": "https://www.incometax.gov.in/iec/foportal/rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-21T21:40:43.400539+00:00"
+      "lastOkAt": "2026-12-22T10:16:41.980901+00:00"
     },
     {
       "name": "GST Network",
       "url": "https://www.gst.gov.in/fomessage/newsupdates",
       "ok": true,
-      "lastOkAt": "2026-12-21T21:40:43.400539+00:00"
+      "lastOkAt": "2026-12-22T10:16:41.980901+00:00"
     },
     {
       "name": "Reserve Bank of India",
       "url": "https://www.rbi.org.in/pressreleases_rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-21T21:40:43.400539+00:00"
+      "lastOkAt": "2026-12-22T10:16:41.980901+00:00"
     },
     {
       "name": "RBI notifications",
       "url": "https://www.rbi.org.in/notifications_rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-21T21:40:43.400539+00:00"
+      "lastOkAt": "2026-12-22T10:16:41.980901+00:00"
     },
     {
       "name": "SEBI",
       "url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&ssid=7&smid=0",
       "ok": true,
-      "lastOkAt": "2026-12-21T21:40:43.400539+00:00"
+      "lastOkAt": "2026-12-22T10:16:41.980901+00:00"
     },
     {
       "name": "NSE",
       "url": "https://nsearchives.nseindia.com/content/RSS/Circulars.xml",
       "ok": true,
-      "lastOkAt": "2026-12-21T21:40:43.400539+00:00"
+      "lastOkAt": "2026-12-22T10:16:41.980901+00:00"
     },
     {
       "name": "PIB",
       "url": "https://www.pib.gov.in/allRel.aspx?reg=3&lang=1",
       "ok": true,
-      "lastOkAt": "2026-12-21T21:40:43.400539+00:00"
+      "lastOkAt": "2026-12-22T10:16:41.980901+00:00"
     },
     {
       "name": "BSE",
       "url": "https://www.bseindia.com/data/xml/notices.xml",
       "ok": true,
-      "lastOkAt": "2026-12-21T21:40:43.400539+00:00"
+      "lastOkAt": "2026-12-22T10:16:41.980901+00:00"
     }
   ],
   "announcements": [
+    {
+      "id": "rbin-13805",
+      "title": "Reserve Bank of India (Asset Reconstruction Companies) Second Amendment Directions, 2026",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13805&Mode=0",
+      "category": "RATES",
+      "summary": "Reserve Bank of India (Asset Reconstruction Companies) Second Amendment Directions, 2026",
+      "ministry": "Reserve Bank of India",
+      "publishedAt": "2026-12-22T10:05:00+00:00",
+      "tags": []
+    },
+    {
+      "id": "rbin-13804",
+      "title": "Reserve Bank of India (Credit Information Companies) Amendment Directions, 2026",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13804&Mode=0",
+      "category": "RATES",
+      "summary": "Reserve Bank of India (Credit Information Companies) Amendment Directions, 2026",
+      "ministry": "Reserve Bank of India",
+      "publishedAt": "2026-12-22T10:05:00+00:00",
+      "tags": [
+        "BORROWER"
+      ]
+    },
+    {
+      "id": "rbin-13803",
+      "title": "Reserve Bank of India (Non-Banking Financial Companies - Governance) Second Amendment Directions, 2026",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13803&Mode=0",
+      "category": "RATES",
+      "summary": "Reserve Bank of India (Non-Banking Financial Companies - Governance) Second Amendment Directions, 2026",
+      "ministry": "Reserve Bank of India",
+      "publishedAt": "2026-12-22T10:05:00+00:00",
+      "tags": []
+    },
+    {
+      "id": "rbin-13802",
+      "title": "Reserve Bank of India (Rural Co-operative Banks - Governance) Second Amendment Directions, 2026",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13802&Mode=0",
+      "category": "RATES",
+      "summary": "Reserve Bank of India (Rural Co-operative Banks - Governance) Second Amendment Directions, 2026",
+      "ministry": "Reserve Bank of India",
+      "publishedAt": "2026-12-22T10:05:00+00:00",
+      "tags": []
+    },
+    {
+      "id": "rbin-13801",
+      "title": "Reserve Bank of India (Urban Co-operative Banks - Governance) Second Amendment Directions, 2026",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13801&Mode=0",
+      "category": "RATES",
+      "summary": "Reserve Bank of India (Urban Co-operative Banks - Governance) Second Amendment Directions, 2026",
+      "ministry": "Reserve Bank of India",
+      "publishedAt": "2026-12-22T10:05:00+00:00",
+      "tags": []
+    },
+    {
+      "id": "rbin-13800",
+      "title": "Reserve Bank of India (All India Financial Institutions - Miscellaneous) Amendment Directions, 2026",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13800&Mode=0",
+      "category": "RATES",
+      "summary": "Reserve Bank of India (All India Financial Institutions - Miscellaneous) Amendment Directions, 2026",
+      "ministry": "Reserve Bank of India",
+      "publishedAt": "2026-12-22T10:05:00+00:00",
+      "tags": []
+    },
+    {
+      "id": "rbin-13799",
+      "title": "Reserve Bank of India (Regional Rural Banks - Governance) Amendment Directions, 2026",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13799&Mode=0",
+      "category": "RATES",
+      "summary": "Reserve Bank of India (Regional Rural Banks - Governance) Amendment Directions, 2026",
+      "ministry": "Reserve Bank of India",
+      "publishedAt": "2026-12-22T10:05:00+00:00",
+      "tags": []
+    },
+    {
+      "id": "rbin-13798",
+      "title": "Reserve Bank of India (Local Area Banks - Governance) Second Amendment Directions, 2026",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13798&Mode=0",
+      "category": "RATES",
+      "summary": "Reserve Bank of India (Local Area Banks - Governance) Second Amendment Directions, 2026",
+      "ministry": "Reserve Bank of India",
+      "publishedAt": "2026-12-22T10:05:00+00:00",
+      "tags": []
+    },
+    {
+      "id": "rbin-13797",
+      "title": "Reserve Bank of India (Payments Banks - Governance) Second Amendment Directions, 2026",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13797&Mode=0",
+      "category": "RATES",
+      "summary": "Reserve Bank of India (Payments Banks - Governance) Second Amendment Directions, 2026",
+      "ministry": "Reserve Bank of India",
+      "publishedAt": "2026-12-22T10:05:00+00:00",
+      "tags": []
+    },
+    {
+      "id": "rbin-13796",
+      "title": "Reserve Bank of India (Small Finance Banks - Governance) Second Amendment Directions, 2026",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13796&Mode=0",
+      "category": "RATES",
+      "summary": "Reserve Bank of India (Small Finance Banks - Governance) Second Amendment Directions, 2026",
+      "ministry": "Reserve Bank of India",
+      "publishedAt": "2026-12-22T10:05:00+00:00",
+      "tags": []
+    },
+    {
+      "id": "bse-20261222-8",
+      "title": "Trading Holidays for the Calendar Year 2027 for Equity and Equity Derivatives Segments",
+      "sourceUrl": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-8/20261222-8.pdf",
+      "category": "MARKETS",
+      "summary": "",
+      "ministry": "BSE Limited",
+      "publishedAt": "2026-12-22T08:20:49+00:00",
+      "tags": [
+        "INVESTOR"
+      ]
+    },
     {
       "id": "rbin-13794",
       "title": "Reserve Bank of India (Secondary Market Transactions in Government Securities) Directions, 2026",
@@ -534,6 +648,16 @@
         "INVESTOR",
         "SAVER"
       ]
+    },
+    {
+      "id": "sebi-106170",
+      "title": "Extension of timelines for compliance with the implementation of Separate Business Unit and the revised Half Yearly Report submission.",
+      "sourceUrl": "https://www.sebi.gov.in/legal/circulars/dec-2026/extension-of-timelines-for-compliance-with-the-implementation-of-separate-business-unit-and-the-revised-half-yearly-report-submission-_106170.html",
+      "category": "MARKETS",
+      "summary": "Extension of timelines for compliance with the implementation of Separate Business Unit and the revised Half Yearly Report submission.",
+      "ministry": "Securities and Exchange Board of India",
+      "publishedAt": "2026-12-08T18:30:00+00:00",
+      "tags": []
     },
     {
       "id": "nse-77862",
