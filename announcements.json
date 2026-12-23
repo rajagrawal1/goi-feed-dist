@@ -1,9 +1,9 @@
 {
   "schemaVersion": 4,
   "tagsRulesVersion": 6,
-  "generatedAt": "2026-12-22T19:55:31.390093+00:00",
-  "version": 1797969331,
-  "expires": "2026-12-29T19:55:31Z",
+  "generatedAt": "2026-12-23T10:04:40.377049+00:00",
+  "version": 1798020280,
+  "expires": "2026-12-30T10:04:40Z",
   "keyId": "433255ec77dedacb",
   "source": "Income Tax Department (incometax.gov.in), GST Network (gst.gov.in), Reserve Bank of India (rbi.org.in), RBI notifications (rbi.org.in), SEBI (sebi.gov.in), NSE (nseindia.com), PIB (pib.gov.in), BSE (bseindia.com)",
   "sources": [
@@ -11,52 +11,64 @@
       "name": "Income Tax Department",
       "url": "https://www.incometax.gov.in/iec/foportal/rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-22T19:55:31.390093+00:00"
+      "lastOkAt": "2026-12-23T10:04:40.377049+00:00"
     },
     {
       "name": "GST Network",
       "url": "https://www.gst.gov.in/fomessage/newsupdates",
       "ok": true,
-      "lastOkAt": "2026-12-22T19:55:31.390093+00:00"
+      "lastOkAt": "2026-12-23T10:04:40.377049+00:00"
     },
     {
       "name": "Reserve Bank of India",
       "url": "https://www.rbi.org.in/pressreleases_rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-22T19:55:31.390093+00:00"
+      "lastOkAt": "2026-12-23T10:04:40.377049+00:00"
     },
     {
       "name": "RBI notifications",
       "url": "https://www.rbi.org.in/notifications_rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-22T19:55:31.390093+00:00"
+      "lastOkAt": "2026-12-23T10:04:40.377049+00:00"
     },
     {
       "name": "SEBI",
       "url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&ssid=7&smid=0",
       "ok": true,
-      "lastOkAt": "2026-12-22T19:55:31.390093+00:00"
+      "lastOkAt": "2026-12-23T10:04:40.377049+00:00"
     },
     {
       "name": "NSE",
       "url": "https://nsearchives.nseindia.com/content/RSS/Circulars.xml",
       "ok": true,
-      "lastOkAt": "2026-12-22T19:55:31.390093+00:00"
+      "lastOkAt": "2026-12-23T10:04:40.377049+00:00"
     },
     {
       "name": "PIB",
       "url": "https://www.pib.gov.in/allRel.aspx?reg=3&lang=1",
       "ok": true,
-      "lastOkAt": "2026-12-22T19:55:31.390093+00:00"
+      "lastOkAt": "2026-12-23T10:04:40.377049+00:00"
     },
     {
       "name": "BSE",
       "url": "https://www.bseindia.com/data/xml/notices.xml",
       "ok": true,
-      "lastOkAt": "2026-12-22T19:55:31.390093+00:00"
+      "lastOkAt": "2026-12-23T10:04:40.377049+00:00"
     }
   ],
   "announcements": [
+    {
+      "id": "bse-20261223-8",
+      "title": "TRADING AND SETTLEMENT PROGRAMME FOR CASH SEGMENT FOR THE PERIOD FROM 01.01.2027 TO 31.01.2027 – T+1 & T+0 Settlement Cycle",
+      "sourceUrl": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261223-8/20261223-8.pdf",
+      "category": "MARKETS",
+      "summary": "",
+      "ministry": "BSE Limited",
+      "publishedAt": "2026-12-23T07:13:22+00:00",
+      "tags": [
+        "INVESTOR"
+      ]
+    },
     {
       "id": "bse-20261222-57",
       "title": "Market Wide Position Limits for Equity Derivatives Segment",
