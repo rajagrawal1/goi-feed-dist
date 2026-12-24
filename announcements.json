@@ -1,9 +1,9 @@
 {
   "schemaVersion": 4,
   "tagsRulesVersion": 6,
-  "generatedAt": "2026-12-24T10:25:53.800092+00:00",
-  "version": 1798107953,
-  "expires": "2026-12-31T10:25:53Z",
+  "generatedAt": "2026-12-24T19:32:04.451281+00:00",
+  "version": 1798140724,
+  "expires": "2026-12-31T19:32:04Z",
   "keyId": "433255ec77dedacb",
   "source": "Income Tax Department (incometax.gov.in), GST Network (gst.gov.in), Reserve Bank of India (rbi.org.in), RBI notifications (rbi.org.in), SEBI (sebi.gov.in), NSE (nseindia.com), PIB (pib.gov.in), BSE (bseindia.com)",
   "sources": [
@@ -11,52 +11,118 @@
       "name": "Income Tax Department",
       "url": "https://www.incometax.gov.in/iec/foportal/rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-24T10:25:53.800092+00:00"
+      "lastOkAt": "2026-12-24T19:32:04.451281+00:00"
     },
     {
       "name": "GST Network",
       "url": "https://www.gst.gov.in/fomessage/newsupdates",
       "ok": true,
-      "lastOkAt": "2026-12-24T10:25:53.800092+00:00"
+      "lastOkAt": "2026-12-24T19:32:04.451281+00:00"
     },
     {
       "name": "Reserve Bank of India",
       "url": "https://www.rbi.org.in/pressreleases_rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-24T10:25:53.800092+00:00"
+      "lastOkAt": "2026-12-24T19:32:04.451281+00:00"
     },
     {
       "name": "RBI notifications",
       "url": "https://www.rbi.org.in/notifications_rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-24T10:25:53.800092+00:00"
+      "lastOkAt": "2026-12-24T19:32:04.451281+00:00"
     },
     {
       "name": "SEBI",
       "url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&ssid=7&smid=0",
       "ok": true,
-      "lastOkAt": "2026-12-24T10:25:53.800092+00:00"
+      "lastOkAt": "2026-12-24T19:32:04.451281+00:00"
     },
     {
       "name": "NSE",
       "url": "https://nsearchives.nseindia.com/content/RSS/Circulars.xml",
       "ok": true,
-      "lastOkAt": "2026-12-24T10:25:53.800092+00:00"
+      "lastOkAt": "2026-12-24T19:32:04.451281+00:00"
     },
     {
       "name": "PIB",
       "url": "https://www.pib.gov.in/allRel.aspx?reg=3&lang=1",
       "ok": true,
-      "lastOkAt": "2026-12-24T10:25:53.800092+00:00"
+      "lastOkAt": "2026-12-24T19:32:04.451281+00:00"
     },
     {
       "name": "BSE",
       "url": "https://www.bseindia.com/data/xml/notices.xml",
       "ok": true,
-      "lastOkAt": "2026-12-24T10:25:53.800092+00:00"
+      "lastOkAt": "2026-12-24T19:32:04.451281+00:00"
     }
   ],
   "announcements": [
+    {
+      "id": "rbin-13808",
+      "title": "Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13808&Mode=0",
+      "category": "RATES",
+      "summary": "Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026",
+      "ministry": "Reserve Bank of India",
+      "publishedAt": "2026-12-24T11:20:00+00:00",
+      "tags": []
+    },
+    {
+      "id": "rbin-13807",
+      "title": "Reserve Bank of India (Digital Payments – Customer Protection) Directions, 2026",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13807&Mode=0",
+      "category": "RATES",
+      "summary": "Reserve Bank of India (Digital Payments – Customer Protection) Directions, 2026",
+      "ministry": "Reserve Bank of India",
+      "publishedAt": "2026-12-24T11:20:00+00:00",
+      "tags": []
+    },
+    {
+      "id": "rbin-13806",
+      "title": "Reserve Bank of India (Payment Systems – Operational Governance) Directions, 2026",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13806&Mode=0",
+      "category": "RATES",
+      "summary": "Reserve Bank of India (Payment Systems – Operational Governance) Directions, 2026",
+      "ministry": "Reserve Bank of India",
+      "publishedAt": "2026-12-24T11:20:00+00:00",
+      "tags": []
+    },
+    {
+      "id": "bse-20261224-14",
+      "title": "Client margin reporting schedule for January 2027 for Commodity Derivatives Segment.",
+      "sourceUrl": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261224-14/20261224-14.pdf",
+      "category": "MARKETS",
+      "summary": "",
+      "ministry": "BSE Limited",
+      "publishedAt": "2026-12-24T11:10:42+00:00",
+      "tags": [
+        "FNO_TRADER"
+      ]
+    },
+    {
+      "id": "bse-20261224-13",
+      "title": "Client margin reporting schedule for January 2027 Currency Derivatives Segment.",
+      "sourceUrl": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261224-13/20261224-13.pdf",
+      "category": "MARKETS",
+      "summary": "",
+      "ministry": "BSE Limited",
+      "publishedAt": "2026-12-24T11:10:37+00:00",
+      "tags": [
+        "FNO_TRADER"
+      ]
+    },
+    {
+      "id": "bse-20261224-12",
+      "title": "Client margin reporting schedule for January 2027 Equity Derivatives Segment.",
+      "sourceUrl": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261224-12/20261224-12.pdf",
+      "category": "MARKETS",
+      "summary": "",
+      "ministry": "BSE Limited",
+      "publishedAt": "2026-12-24T11:10:31+00:00",
+      "tags": [
+        "FNO_TRADER"
+      ]
+    },
     {
       "id": "bse-20261224-7",
       "title": "Mock Trading on Friday, December 25, 2026, for Equity Derivatives segment (PR & DR)",
