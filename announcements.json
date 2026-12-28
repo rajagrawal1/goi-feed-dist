@@ -1,9 +1,9 @@
 {
   "schemaVersion": 4,
   "tagsRulesVersion": 6,
-  "generatedAt": "2026-12-28T11:34:15.200461+00:00",
-  "version": 1798457655,
-  "expires": "2027-01-04T11:34:15Z",
+  "generatedAt": "2026-12-28T23:23:11.155622+00:00",
+  "version": 1798500191,
+  "expires": "2027-01-04T23:23:11Z",
   "keyId": "433255ec77dedacb",
   "source": "Income Tax Department (incometax.gov.in), GST Network (gst.gov.in), Reserve Bank of India (rbi.org.in), RBI notifications (rbi.org.in), SEBI (sebi.gov.in), NSE (nseindia.com), PIB (pib.gov.in), BSE (bseindia.com)",
   "sources": [
@@ -11,52 +11,88 @@
       "name": "Income Tax Department",
       "url": "https://www.incometax.gov.in/iec/foportal/rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-28T11:34:15.200461+00:00"
+      "lastOkAt": "2026-12-28T23:23:11.155622+00:00"
     },
     {
       "name": "GST Network",
       "url": "https://www.gst.gov.in/fomessage/newsupdates",
       "ok": true,
-      "lastOkAt": "2026-12-28T11:34:15.200461+00:00"
+      "lastOkAt": "2026-12-28T23:23:11.155622+00:00"
     },
     {
       "name": "Reserve Bank of India",
       "url": "https://www.rbi.org.in/pressreleases_rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-28T11:34:15.200461+00:00"
+      "lastOkAt": "2026-12-28T23:23:11.155622+00:00"
     },
     {
       "name": "RBI notifications",
       "url": "https://www.rbi.org.in/notifications_rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-28T11:34:15.200461+00:00"
+      "lastOkAt": "2026-12-28T23:23:11.155622+00:00"
     },
     {
       "name": "SEBI",
       "url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&ssid=7&smid=0",
       "ok": true,
-      "lastOkAt": "2026-12-28T11:34:15.200461+00:00"
+      "lastOkAt": "2026-12-28T23:23:11.155622+00:00"
     },
     {
       "name": "NSE",
       "url": "https://nsearchives.nseindia.com/content/RSS/Circulars.xml",
       "ok": true,
-      "lastOkAt": "2026-12-28T11:34:15.200461+00:00"
+      "lastOkAt": "2026-12-28T23:23:11.155622+00:00"
     },
     {
       "name": "PIB",
       "url": "https://www.pib.gov.in/allRel.aspx?reg=3&lang=1",
       "ok": true,
-      "lastOkAt": "2026-12-28T11:34:15.200461+00:00"
+      "lastOkAt": "2026-12-28T23:23:11.155622+00:00"
     },
     {
       "name": "BSE",
       "url": "https://www.bseindia.com/data/xml/notices.xml",
       "ok": true,
-      "lastOkAt": "2026-12-28T11:34:15.200461+00:00"
+      "lastOkAt": "2026-12-28T23:23:11.155622+00:00"
     }
   ],
   "announcements": [
+    {
+      "id": "bse-20261228-44",
+      "title": "Change in the Contract Expiry date of Currency Derivative Contracts",
+      "sourceUrl": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261228-44/20261228-44.pdf",
+      "category": "MARKETS",
+      "summary": "",
+      "ministry": "BSE Limited",
+      "publishedAt": "2026-12-28T14:16:15+00:00",
+      "tags": [
+        "FNO_TRADER"
+      ]
+    },
+    {
+      "id": "nse-78242",
+      "title": "Introduction of Futures & Options Contracts on Seven Individual Securities",
+      "sourceUrl": "https://nsearchives.nseindia.com/content/circulars/FAOP78242.pdf",
+      "category": "MARKETS",
+      "summary": "",
+      "ministry": "National Stock Exchange of India",
+      "publishedAt": "2026-12-27T18:30:00+00:00",
+      "tags": [
+        "FNO_TRADER"
+      ]
+    },
+    {
+      "id": "nse-78193",
+      "title": "Change in the Expiry date and Maturity date of Contracts",
+      "sourceUrl": "https://nsearchives.nseindia.com/content/circulars/CD78193.pdf",
+      "category": "MARKETS",
+      "summary": "",
+      "ministry": "National Stock Exchange of India",
+      "publishedAt": "2026-12-27T18:30:00+00:00",
+      "tags": [
+        "FNO_TRADER"
+      ]
+    },
     {
       "id": "rbin-13808",
       "title": "Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026",
