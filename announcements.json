@@ -1,9 +1,9 @@
 {
   "schemaVersion": 4,
   "tagsRulesVersion": 6,
-  "generatedAt": "2026-12-28T23:23:11.155622+00:00",
-  "version": 1798500191,
-  "expires": "2027-01-04T23:23:11Z",
+  "generatedAt": "2026-12-29T11:00:26.536137+00:00",
+  "version": 1798542026,
+  "expires": "2027-01-05T11:00:26Z",
   "keyId": "433255ec77dedacb",
   "source": "Income Tax Department (incometax.gov.in), GST Network (gst.gov.in), Reserve Bank of India (rbi.org.in), RBI notifications (rbi.org.in), SEBI (sebi.gov.in), NSE (nseindia.com), PIB (pib.gov.in), BSE (bseindia.com)",
   "sources": [
@@ -11,52 +11,164 @@
       "name": "Income Tax Department",
       "url": "https://www.incometax.gov.in/iec/foportal/rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-28T23:23:11.155622+00:00"
+      "lastOkAt": "2026-12-29T11:00:26.536137+00:00"
     },
     {
       "name": "GST Network",
       "url": "https://www.gst.gov.in/fomessage/newsupdates",
       "ok": true,
-      "lastOkAt": "2026-12-28T23:23:11.155622+00:00"
+      "lastOkAt": "2026-12-29T11:00:26.536137+00:00"
     },
     {
       "name": "Reserve Bank of India",
       "url": "https://www.rbi.org.in/pressreleases_rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-28T23:23:11.155622+00:00"
+      "lastOkAt": "2026-12-29T11:00:26.536137+00:00"
     },
     {
       "name": "RBI notifications",
       "url": "https://www.rbi.org.in/notifications_rss.xml",
       "ok": true,
-      "lastOkAt": "2026-12-28T23:23:11.155622+00:00"
+      "lastOkAt": "2026-12-29T11:00:26.536137+00:00"
     },
     {
       "name": "SEBI",
       "url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&ssid=7&smid=0",
       "ok": true,
-      "lastOkAt": "2026-12-28T23:23:11.155622+00:00"
+      "lastOkAt": "2026-12-29T11:00:26.536137+00:00"
     },
     {
       "name": "NSE",
       "url": "https://nsearchives.nseindia.com/content/RSS/Circulars.xml",
       "ok": true,
-      "lastOkAt": "2026-12-28T23:23:11.155622+00:00"
+      "lastOkAt": "2026-12-29T11:00:26.536137+00:00"
     },
     {
       "name": "PIB",
       "url": "https://www.pib.gov.in/allRel.aspx?reg=3&lang=1",
       "ok": true,
-      "lastOkAt": "2026-12-28T23:23:11.155622+00:00"
+      "lastOkAt": "2026-12-29T11:00:26.536137+00:00"
     },
     {
       "name": "BSE",
       "url": "https://www.bseindia.com/data/xml/notices.xml",
       "ok": true,
-      "lastOkAt": "2026-12-28T23:23:11.155622+00:00"
+      "lastOkAt": "2026-12-29T11:00:26.536137+00:00"
     }
   ],
   "announcements": [
+    {
+      "id": "rbin-13818",
+      "title": "Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13818&Mode=0",
+      "category": "RATES",
+      "summary": "Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+      "ministry": "Reserve Bank of India",
+      "publishedAt": "2026-12-29T10:55:00+00:00",
+      "tags": []
+    },
+    {
+      "id": "rbin-13817",
+      "title": "Reserve Bank of India (Urban Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13817&Mode=0",
+      "category": "RATES",
+      "summary": "Reserve Bank of India (Urban Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+      "ministry": "Reserve Bank of India",
+      "publishedAt": "2026-12-29T10:55:00+00:00",
+      "tags": []
+    },
+    {
+      "id": "rbin-13816",
+      "title": "Reserve Bank of India (Regional Rural Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13816&Mode=0",
+      "category": "RATES",
+      "summary": "Reserve Bank of India (Regional Rural Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+      "ministry": "Reserve Bank of India",
+      "publishedAt": "2026-12-29T10:55:00+00:00",
+      "tags": []
+    },
+    {
+      "id": "rbin-13815",
+      "title": "Reserve Bank of India (Local Area Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13815&Mode=0",
+      "category": "RATES",
+      "summary": "Reserve Bank of India (Local Area Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+      "ministry": "Reserve Bank of India",
+      "publishedAt": "2026-12-29T10:55:00+00:00",
+      "tags": []
+    },
+    {
+      "id": "rbin-13814",
+      "title": "Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13814&Mode=0",
+      "category": "RATES",
+      "summary": "Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+      "ministry": "Reserve Bank of India",
+      "publishedAt": "2026-12-29T10:55:00+00:00",
+      "tags": []
+    },
+    {
+      "id": "rbin-13813",
+      "title": "Reserve Bank of India (Small Finance Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13813&Mode=0",
+      "category": "RATES",
+      "summary": "Reserve Bank of India (Small Finance Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+      "ministry": "Reserve Bank of India",
+      "publishedAt": "2026-12-29T10:55:00+00:00",
+      "tags": []
+    },
+    {
+      "id": "rbin-13812",
+      "title": "Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13812&Mode=0",
+      "category": "RATES",
+      "summary": "Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+      "ministry": "Reserve Bank of India",
+      "publishedAt": "2026-12-29T10:55:00+00:00",
+      "tags": []
+    },
+    {
+      "id": "bse-20261229-13",
+      "title": "SETTLEMENT PROGRAMME FOR THE CURRENCY DERIVATIVES SEGMENT FOR THE PERIOD FROM 01.01.2027 TO 31.01.2027",
+      "sourceUrl": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261229-13/20261229-13.pdf",
+      "category": "MARKETS",
+      "summary": "",
+      "ministry": "BSE Limited",
+      "publishedAt": "2026-12-29T10:51:48+00:00",
+      "tags": [
+        "FNO_TRADER"
+      ]
+    },
+    {
+      "id": "rbin-13811",
+      "title": "Government Sponsored Schemes- Implementation",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13811&Mode=0",
+      "category": "RATES",
+      "summary": "Government Sponsored Schemes- Implementation",
+      "ministry": "Reserve Bank of India",
+      "publishedAt": "2026-12-29T10:35:00+00:00",
+      "tags": []
+    },
+    {
+      "id": "rbin-13810",
+      "title": "Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Fourth Amendment Directions, 2026",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13810&Mode=0",
+      "category": "RATES",
+      "summary": "Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Fourth Amendment Directions, 2026",
+      "ministry": "Reserve Bank of India",
+      "publishedAt": "2026-12-29T10:30:00+00:00",
+      "tags": []
+    },
+    {
+      "id": "rbin-13809",
+      "title": "Customer Service by Authorised Persons – Cross-border Transactions",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13809&Mode=0",
+      "category": "RATES",
+      "summary": "Customer Service by Authorised Persons – Cross-border Transactions",
+      "ministry": "Reserve Bank of India",
+      "publishedAt": "2026-12-29T09:10:00+00:00",
+      "tags": []
+    },
     {
       "id": "bse-20261228-44",
       "title": "Change in the Contract Expiry date of Currency Derivative Contracts",
